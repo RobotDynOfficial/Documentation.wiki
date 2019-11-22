@@ -6,7 +6,7 @@
     * [Google Docs](wiki/GoogleDocs)
     * [Blynk](wiki/Blynk)
     * [FTP Server with SD Card](wiki/ftp-server-sd)
-    * [Data Logger with Remote SQL Server](wiki/data-logger-mysql)
+    * [Data Logger with Remote SQL Server](wiki/MEGA2560-EthernetW5500-Data-Logger-Mysql)
     * [Online Graph for Sensor](wiki/MEGA2560-EthernetW5500-Online-Graph-for-Sensor)
     * [Web Server](wiki/MEGA2560-EthernetW5500-WebServer)
 * TM1637 7-Segment LED Modules

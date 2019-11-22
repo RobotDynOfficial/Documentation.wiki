@@ -1,16 +1,10 @@
-::: {.highlight}
-c++
-:::
-
-Web Server
-==========
+# Web Server
 
 In the following example, we will create a sketch that turns your Mega
 ETH board to a Web Server that serves just one static HTML page that it
 reads from a file on an SD card.
 
-Creating the Web Page
----------------------
+## Creating the Web Page
 
 Let's create a simple HTML page and store it on an SD card using your
 computer and a card reader. While you can use almost any text editor to
@@ -19,7 +13,7 @@ syntaxis and automatically close HTML tags. Geany (geany.org) is an
 example of such an editor available on almost all operating systems.
 Create the following web page in the editor:
 
-``` {.sourceCode .HTML}
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -32,10 +26,9 @@ Create the following web page in the editor:
 </html>
 ```
 
-Store it on the SD card in the root directory as *index.html*.
+Store it on the SD card in the root directory as `index.html`.
 
-Preparing the sketch
---------------------
+## Preparing the sketch
 
 We will need to configure the pin 4 for the SD card reader to work, then
 we initialize the network library, generate a presumably unique MAC
@@ -53,6 +46,7 @@ card is inserted into the onboard card reader.
 
 Let's get down to the code:
 
+```cpp
     #include <SPI.h>
     #include <Ethernet3.h>
     #include <EEPROM.h>
@@ -144,3 +138,4 @@ Let's get down to the code:
             client.stop(); // close the connection
         } // end of session with client
     }
+```

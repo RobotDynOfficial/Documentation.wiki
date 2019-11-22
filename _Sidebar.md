@@ -1,6 +1,6 @@
 * Mega 2560 ETH
   * [Description](wiki/MEGA2560-EthernetW5500-Description)
-  * [Specification](MEGA2560-EthernetW5500/en/Specifications/specifications.md)
+  * [Specification](wiki/MEGA2560-EthernetW5500-Specification)
   * [Basic Networking Setup](wiki/basic-networking.md)
   * Examples
     * [Google Docs](wiki/GoogleDocs)

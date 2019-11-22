@@ -1,15 +1,7 @@
-<ul>
-  <li>Mega 2560 ETH
-    <ul>
-      <li>Description</li>
-      <li>Specification</li>
-      <li>Basic Networking Setup</li>
-      <li>Examples
-        <ul>
-          <li>Google Docs</li>
-          <li>Blynk</li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-</ul>
+*Mega 2560 ETH
+  *[Description](MEGA2560-EthernetW5500/en/Description/description.md)
+  *[Specification](./MEGA2560-EthernetW5500/en/Specifications/specifications.md)
+  *[Basic Networking Setup](MEGA2560-EthernetW5500/en/Tutorials/basic-networking.md)
+  *Examples
+    *[Google Docs](MEGA2560-EthernetW5500/en/Tutorials/GoogleDocs.md)
+    *[Blynk](MEGA2560-EthernetW5500/en/Tutorials/blynk.rst)

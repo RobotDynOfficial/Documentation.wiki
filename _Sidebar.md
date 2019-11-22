@@ -9,4 +9,7 @@
     * [Data Logger with Remote SQL Server](wiki/data-logger-mysql)
     * [Online Graph for Sensor](wiki/Online-Graph-for-Sensor)
     * [Web Server](wiki/WebServer)
+* TM1637 7-Segment LED Modules
+  * [Description](wiki/Mod-LED-Display-4D-7S-TM1637-30x14mm-Description)
+  * Examples(wiki/Examples-of-use)
 

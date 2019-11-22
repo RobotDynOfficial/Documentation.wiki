@@ -13,7 +13,7 @@ temperature sensor data to a Google Sheets document.
 ## Step 2: Create a Google Form and Get FORM KEY
 
 ----------------------------------------------------------------------------
-  ![Fig 1. Create a new form](getformkey.jpg)   ![Fig 2. Make a simple TEXT form and click *Send Form*](getformkey2.jpg)
+  ![Fig 1. Create a new form](MEGA2560-EthernetW5500/en/Tutorials/getformkey.jpg)   ![Fig 2. Make a simple TEXT form and click *Send Form*](getformkey2.jpg)
   ![Fig 3. Copy form URL](getformkey3.jpg)      ![Fig 4. View page source and copy the Text input box ID](getformkey4.jpg)
   --------------------------------------------- ----------------------------------------------------------------------------
 

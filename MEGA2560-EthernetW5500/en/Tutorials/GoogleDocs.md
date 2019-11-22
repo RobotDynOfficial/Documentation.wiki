@@ -13,8 +13,8 @@ temperature sensor data to a Google Sheets document.
 ## Step 2: Create a Google Form and Get FORM KEY
 
 ----------------------------------------------------------------------------
-  ![Fig 1. Create a new form](MEGA2560-EthernetW5500/en/Tutorials/getformkey.jpg)   ![Fig 2. Make a simple TEXT form and click *Send Form*](getformkey2.jpg)
-  ![Fig 3. Copy form URL](getformkey3.jpg)      ![Fig 4. View page source and copy the Text input box ID](getformkey4.jpg)
+  ![Fig 1. Create a new form](MEGA2560-EthernetW5500/en/Tutorials/getformkey.jpg)   ![Fig 2. Make a simple TEXT form and click *Send Form*](MEGA2560-EthernetW5500/en/Tutorials/getformkey2.jpg)
+  ![Fig 3. Copy form URL](MEGA2560-EthernetW5500/en/Tutorials/getformkey3.jpg)      ![Fig 4. View page source and copy the Text input box ID](MEGA2560-EthernetW5500/en/Tutorials/getformkey4.jpg)
   --------------------------------------------- ----------------------------------------------------------------------------
 
 Go to your new Google Drive and create a form. In this example I use a
@@ -31,7 +31,7 @@ is your **form key**, you will need to copy it.
 ## Step 3: Pushingbox, Service and Scenarios
 
  ----------------------------------------------------------------------------------------------
-  ![Fig 1. Create a new custom service](pushingbox.jpg)   ![Fig 2. Copy responce page URL and paste to pushingbox.com Service URL field](pushbox2.jpg)
+  ![Fig 1. Create a new custom service](MEGA2560-EthernetW5500/en/Tutorials/pushingbox.jpg)   ![Fig 2. Copy responce page URL and paste to pushingbox.com Service URL field](MEGA2560-EthernetW5500/en/Tutorials/pushbox2.jpg)
   ------------------------------------------------------- 
 
 Log in to pushingbox.com using the same Google account. Go to *My

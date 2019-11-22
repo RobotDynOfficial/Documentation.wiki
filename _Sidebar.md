@@ -3,6 +3,6 @@
   * [Specification](MEGA2560-EthernetW5500/en/Specifications/specifications.md)
   * [Basic Networking Setup](MEGA2560-EthernetW5500/en/Tutorials/basic-networking.md)
   * Examples
-    * [Google Docs](MEGA2560-EthernetW5500/en/Tutorials/GoogleDocs.md)
+    * [Google Docs](MEGA2560-EthernetW5500/en/Tutorials/GoogleDocs)
     * [Blynk](MEGA2560-EthernetW5500/en/Tutorials/blynk.rst)
 

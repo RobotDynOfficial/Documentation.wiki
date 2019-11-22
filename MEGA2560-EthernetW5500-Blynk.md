@@ -8,8 +8,8 @@ projects by simply dragging and dropping widgets.
 * [Downloads, docs, tutorials](http://www.blynk.cc)
 * [Sketch generator](http://examples.blynk.cc)
 * [Blynk community](http://community.blynk.cc)
-* Follow Blynk:                 [](http://www.fb.com/blynkapp)
-                                [](http://twitter.com/blynk_app)
+* [Follow Blynk on Facebook](http://www.fb.com/blynkapp)
+* [Follow Blynk on Twitter](http://twitter.com/blynk_app)
 
 Blynk library is licensed under MIT license
 This example code is in public domain.
@@ -19,8 +19,7 @@ You’ll need:
    * Blynk App (download from AppStore or Google Play)
    * RobotDyn Mega ETH board
 
-::
-
+```cpp
     #include <SPI.h>
     #include <Ethernet3.h>
     #include <BlynkSimpleEthernet2.h>
@@ -49,3 +48,4 @@ You’ll need:
       // to avoid delay() function!
     }
     
+```

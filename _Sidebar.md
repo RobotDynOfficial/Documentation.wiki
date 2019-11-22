@@ -11,5 +11,5 @@
     * [Web Server](wiki/WebServer)
 * TM1637 7-Segment LED Modules
   * [Description](wiki/Mod-LED-Display-4D-7S-TM1637-30x14mm-Description)
-  * Examples(wiki/Mod-LED-Display-4D-7S-TM1637-30x14mm-Examples_of_use)
+  * [Examples](wiki/Mod-LED-Display-4D-7S-TM1637-30x14mm-Examples_of_use)
 

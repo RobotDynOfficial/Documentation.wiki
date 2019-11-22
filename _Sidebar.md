@@ -8,7 +8,7 @@
     * [FTP Server with SD Card](wiki/ftp-server-sd)
     * [Data Logger with Remote SQL Server](wiki/data-logger-mysql)
     * [Online Graph for Sensor](wiki/Online-Graph-for-Sensor)
-    * [Web Server](wiki/WebServer)
+    * [Web Server](wiki/MEGA2560-EthernetW5500-WebServer)
 * TM1637 7-Segment LED Modules
   * [Description](wiki/Mod-LED-Display-4D-7S-TM1637-30x14mm-Description)
   * [Examples](wiki/Mod-LED-Display-4D-7S-TM1637-30x14mm-Examples_of_use)

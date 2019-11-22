@@ -1,10 +1,5 @@
 ## MEGA 2560 ETH R3 with ATmega2560 & W5500
 
-<style>
-    th {
-        display: none;
-    }
-</style>
 
 |<!-- -->|<!-- -->|
 |---|---|

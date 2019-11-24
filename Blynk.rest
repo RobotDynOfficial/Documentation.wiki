@@ -12,8 +12,8 @@ projects by simply dragging and dropping widgets.
 * Downloads, docs, tutorials: http://www.blynk.cc
 * Sketch generator:           http://examples.blynk.cc
 * Blynk community:            http://community.blynk.cc
-* Follow Blynk:               http://www.fb.com/blynkapp
-                              http://twitter.com/blynk_app
+* Follow Blynk: http://www.fb.com/blynkapp
+                http://twitter.com/blynk_app
 
 Blynk library is licensed under MIT license
 This example code is in the public domain.

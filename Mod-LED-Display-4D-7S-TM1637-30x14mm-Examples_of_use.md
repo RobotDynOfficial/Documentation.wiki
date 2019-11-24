@@ -4,17 +4,17 @@ In this example, we connect RobotDyn 4-Digit 7-Segment Tube to an MCU (RobotDyn 
 
 This module comes either with a colon (for time display):
 
-![](PHOTO==TOP==0G-00004781==Mod-LED-Display-4D-7S==Green-clock-colon.jpg)
+![](tms1637_led_PHOTO==TOP==0G-00004781==Mod-LED-Display-4D-7S==Green-clock-colon.jpg)
 
 or decimal points after every digit:
 
-![](PHOTO==TOP==0G-00004781==Mod-LED-Display-4D-7S==Green-decimal-point.jpg)
+![](tms1637_led_PHOTO==TOP==0G-00004781==Mod-LED-Display-4D-7S==Green-decimal-point.jpg)
 
 
 
 ## Connection
 
-![](tm1637-and-arduino-2.jpg) 
+![](tms1637_led_tm1637-and-arduino-2.jpg) 
 
 The LED module has 4 pins: 5v, Gnd, CLK and DIO. We connect 5v and Gnd to the corresponding pins of MCU, CLK and DIO to any free digitals pins.
 
@@ -129,7 +129,7 @@ In the following example we will create a digital clock with a Real Time Clock (
 https://github.com/reeedstudio/libraries/blob/master/DigitalTube/TM1637.h
 ```
 
-![Schematics](Making-a-Digital-Clock-Arduino-7-Segment-4-Digit-TM1637.png)
+![Schematics](tms1637_led_Making-a-Digital-Clock-Arduino-7-Segment-4-Digit-TM1637.png)
 
 Connect control buttons to MCU pins via 220 Ohm resistors to properly load the power circuit. Connect the SQW pin of the RTC module to INT 0 of your MCU board. This way the RTC will send commands to the MCU to blink **```:```** on your clock. Set time by pressing button 1 and, simultaneously button 2 to adjust hours or button 3 to adjust minutes.
 

@@ -1,8 +1,4 @@
-.. highlight:: c++
-
-#############
-Blynk Example    
-#############
+# Blynk Example    
 
 Blynk is a platform with iOS and Android apps to control
 Mega ETH and other popular microcontrollers over the Internet.

@@ -14,12 +14,6 @@
 
 ### Technical details
 
-<style>
-    th {
-        display: none;
-    }
-</style>
-
 |<!-- -->|<!-- -->|
 |---|---|
 | Dimensions | 40mm x20mm x12mm |

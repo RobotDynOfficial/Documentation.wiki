@@ -8,7 +8,7 @@ ETH board to a Web Server that serves a graphical representation of a valure pro
 
 We connect a photoresistor to 5V, GND and A0 pins of Mega 2560 ETH in such a way that the minimum light intensity is zero, while the maximum is 1024.
 
-![Fig 1. Sensor connection diagram](photosensor.svg)
+![Fig 1. Sensor connection diagram](images/mega2560_photosensor.svg)
 
 ## Preparing the Web Page on SD Card
 
@@ -672,7 +672,7 @@ void loop(){
 
 ## The Results
 
-![Fig.1](online-graph-results.jpg)
-![Fig.2](online-graph-results2.jpg)
-![Fig.3](online-graph-results3.jpg)
+![Fig.1](images/mega2560_online-graph-results.jpg)
+![Fig.2](images/mega2560_online-graph-results2.jpg)
+![Fig.3](images/mega2560_online-graph-results3.jpg)
 

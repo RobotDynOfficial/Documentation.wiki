@@ -11,5 +11,5 @@
     * [Web Server](MEGA2560-EthernetW5500-WebServer)
 * TM1637 7-Segment LED Modules
   * [Description](Mod-LED-Display-4D-7S-TM1637-30x14mm-Description)
-  * [Examples](Mod-LED-Display-4D-7S-TM1637-30x14mm-Examples_of_use)
+  * [Examples](Mod-LED-Display-4D-7S-TM1637-30x14mm-Examples-of-use)
 

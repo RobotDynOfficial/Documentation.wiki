@@ -15,7 +15,7 @@
 .Browse tutorials
 [%collapsible]
 ====
-link:eth-basic-networking.md[Basic networking setup of ETH boards]*
+* *link:eth-basic-networking.md[Basic networking setup of ETH boards]*
 * *link:eth-advanced-use-cases.md[Advanced use cases of ETH boards]*
 * *link:tm1637-7s-led-examples.md[TM1637 7-segment LED examples]*
 * *link:max7221-8x8-led-examples.md[MAX7221 8x8 LED matrix examples]*

@@ -1,36 +1,22 @@
-= Sample
-:nofooter:
-:source-highlighter: highlightjs
- 
-== Collapse
- 
+== RobotDyn Products
+.Documents
 [%collapsible]
 ====
-Example block turns into collapsible summary/details.
+MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104[MEGA2560-EthernetW5500.md]
+Mod-LED-Display-4D-7S-TM1637-30x14mm[Mod-LED-Display-4D-7S-TM1637-30x14mm.md]
+Mod-MatrixLED-8x8-MAX7221[Mod-MatrixLED-8x8-MAX7221.md]
 ====
  
-== Exercise
- 
-. Implement the `Application` class with `main(String[] args)` method.
- 
-=== Solution
+
+=== Tutorials
  
 // The title attribute is used as
 // clickable text to open the example block.
-.Click to see solution
+.Browse tutorials
 [%collapsible]
 ====
-[,java]
-----
-package mrhaki;
- 
-import io.micronaut.runtime.Micronaut;
- 
-public class Application {
- 
-    public static void main(String[] args) {
-        Micronaut.run(Application.class);
-    }
-}
-----
+Basic networking setup of ETH boards[eth-basic-networking.md]
+Advanced use cases of ETH boards[eth-advanced-use-cases.md]
+TM1637 7-segment LED examples[tm1637-7s-led-examples.md]
+MAX7221 8x8 LED matrix examples[max7221-8x8-led-examples.md]
 ====

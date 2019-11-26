@@ -1,6 +1,6 @@
 = Sample
-:nofooter:
-:source-highlighter: highlightjs
+
+
  
 == Collapse
  

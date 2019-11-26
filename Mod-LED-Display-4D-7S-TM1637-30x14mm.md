@@ -1,7 +1,7 @@
 
 This is a basic 4-digit 7-segment display module, it is used to display numbers.
 
-Module connecting to digital I/O on 2 pins.
+This module connects to 2 digital I/O pins.
 
 
 ## TM1637 Pin Configuration
@@ -31,5 +31,14 @@ TM1637 DISPLAY is a four terminal device. We will describe function of each pin 
 
 For using with Arduino use library: [TM1637.h](#https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/TM1637.zip)
 
+## Kit Contents
 
+1 x Mod-LED-Display-4D-7S-TM1637-30x14mm
+
+
+## Documents
+
+* Dimensional drawing (DIM): [JPG](https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/DIM==0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm.jpg) [PDF](https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/DIM==0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm.pdf)
+* Input and Output (I/O) diagram: [JPG](https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/PINOUT==0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm.jpg) [PDF](https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/PINOUT==0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm.pdf)
+* Schematic: [PDF](https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/Schematic==0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm.pdf)
 

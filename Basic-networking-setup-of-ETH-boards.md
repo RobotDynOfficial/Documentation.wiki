@@ -16,7 +16,7 @@
 
 [**IP address**](#ip-address)
 
-  [IPv4 vs IPv6]|(#ipv4-vs-ipv6)
+  [IPv4 vs IPv6](#ipv4-vs-ipv6)
 
   [Hard-coding IP address into the sketch](#hard-coding-ip-address-into-the-sketch)
 

@@ -19,4 +19,5 @@
 * *link:Advanced-Use-Cases-for-RobotDyn-Ethernet-boards[Advanced use cases of ETH boards]*
 * *link:TM1637-7-segment-LED-examples[TM1637 7-segment LED examples]*
 * *link:max7221-8x8-led-examples[MAX7221 8x8 LED matrix examples]*
+* *link:TM1637-7-segment-LED-examples[RTC examples]*
 ====

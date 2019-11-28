@@ -2,11 +2,11 @@
 
 ## Table of Contents
 
-[Connection](#connection)
-[Software](#software)
-[Display a preset numeric value](#display-a-preset-numeric-value)
-[Display temperature and humidity](#display-temperature-and-humidity)
-[Digital clock](#digital-clock)
+* [Connection](#connection)
+* [Software](#software)
+* [Display a preset numeric value](#display-a-preset-numeric-value)
+* [Display temperature and humidity](#display-temperature-and-humidity)
+* [Digital clock](#digital-clock)
 
 
 Often in our projects we need to display some information, and quite often, it is digital, like, time or temperature. In such a case, a TM1637-based LED is a very convenient choice.

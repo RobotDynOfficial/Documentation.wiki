@@ -20,5 +20,5 @@
 * *link:TM1637-7-segment-LED-examples[TM1637 7-segment LED examples]*
 * *link:max7221-8x8-led-examples[MAX7221 8x8 LED matrix examples]*
 * *link:TM1637-7-segment-LED-examples[RTC examples]*
-* *link:Tutorials/max72xx-pong-game[PONG Game with MAX7219 LED Matrix module]*
+* *link:max72xx-pong-game[PONG Game with MAX7219 LED Matrix module]*
 ====

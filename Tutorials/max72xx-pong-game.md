@@ -1,5 +1,5 @@
 # LED Matrix Pong Game with RobotDyn MAX7219 Module and RobotDyn (Arduino) Uno
-
+<!-- SKU:XXXXXXXXXX -->
 RobotDyn Dot Matrix LED module features a MAX7219 chip that allows to control a 8x8 LED module with only 5 wires. Without this chip a 8x8 LED matrix would require 8 columns + 8 rows + 1 ground = 17 wires. Not only that, MAX7219 modules can be daisy-chained, so you can control up to 8 chained LED modules!
 
 ![](Tutorials/max72xx-pong-game-1.jpg)

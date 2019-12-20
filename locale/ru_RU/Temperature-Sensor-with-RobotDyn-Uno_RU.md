@@ -69,7 +69,7 @@
 
 ## Настройки Arduino IDE для платы Arduino UNO 
 
-![](Tutorials/meteo_ard_ide.png)
+![](mages/Temperature-Sensor-with-RobotDyn-Uno_1.png)
 
 ## Код
 
@@ -280,17 +280,17 @@ void matrixPrint(String tape){
 
 ## DH11 + LCD1602 + SD + RTC
 
-![](Tutorials/meteo_ard_lcd.gif)
+![](mages/Temperature-Sensor-with-RobotDyn-Uno_2.gif)
 
 
 ## DH11 + LED matrix + SD + RTC
 
-![](Tutorials/meteo_ard_matrix.gif)
+![](mages/Temperature-Sensor-with-RobotDyn-Uno_3.gif)
 
 
 ## DH11 + сегментный индикатор + SD + RTC
 
-![](Tutorials/meteo_ard_segm.gif)
+![](mages/Temperature-Sensor-with-RobotDyn-Uno_4.gif)
 
 ## На SD карту в файл file.txt пишутся данные с датчика в таком виде:
 

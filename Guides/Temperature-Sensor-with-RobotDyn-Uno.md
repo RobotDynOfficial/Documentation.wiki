@@ -69,7 +69,7 @@ Connect LED matrices in a chain, SDO->SDI, CLK-CLK, CS->CS, 5V->5V, GND->GND
 
 ## Arduino IDE Settings
 
-![](Temperature-Sensor-with-RobotDyn-Uno_1.jpg)
+![](images/Temperature-Sensor-with-RobotDyn-Uno_1.jpg)
 
 
 ## Sketch
@@ -281,17 +281,17 @@ void matrixPrint(String tape){
 
 ## DH11 + LCD1602 + SD + RTC
 
-![](Tutorials/Ard_Lcd.jpg)
+![](images/Temperature-Sensor-with-RobotDyn-Uno_2.gif)
 
 
 ## DH11 + LED matrix + SD + RTC
 
-![](Tutorials/Ard_matrix.gif)
+![](mages/Temperature-Sensor-with-RobotDyn-Uno_3.gif)
 
 
 ## DH11 + сегментный индикатор + SD + RTC
 
-![](Tutorials/ard_segm.jpg)
+![](mages/Temperature-Sensor-with-RobotDyn-Uno_4.gif)
 
 ## Results
 

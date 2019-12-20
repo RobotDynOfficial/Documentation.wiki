@@ -1,7 +1,7 @@
 [cols="^.>,^.<"]
 |===
-|image:https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home]{set:cellbgcolor:grey}
-|image:https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home-ru_RU]{set:cellbgcolor:grey}
+|image:https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home]{set:cellbgcolor:gray}
+|image:https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/ru.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home-ru_RU]{set:cellbgcolor:gray}
 |===
 == RobotDyn Products
 .Documents

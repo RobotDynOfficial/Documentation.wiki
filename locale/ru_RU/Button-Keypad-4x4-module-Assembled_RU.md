@@ -2,7 +2,7 @@
 
 Клавиатура Button Keypad 4x4 module (Assembled)  очень похожа на очень распространенную клавиатуру [Matrix Membrane Keypad 16 Key (4x4)](https://robotdyn.com/matrix-membrane-keypad-16-key-4x4.html), но на самом деле работает совсем иначе. На клавиатуре Matrix Membrane Keypad 16 Key (4x4) кнопки образуют матрицу 4x4 и чтобы подключить данную клавиатуру к микроконтроллеру необходимо использовать 8 контактов, что для некоторых проектов очень расточительно. Клавиатура Button Keypad 4x4 module (Assembled) имеет всего 3 контакта (VCC, GND, Out) и для подключения к микроконтроллеру (например, Arduino) достаточно одного аналогового входа.
 
-1.jpg
+1.
 
 ![img](images/Button_Keypad_4x4_module_(Assembled)_1.jpg)
 
@@ -16,7 +16,7 @@
 
 Схема электрическая клавиатуры Button Keypad 4x4 module (Assembled):
 
-2.jpg
+2.
 
 
 
@@ -38,7 +38,7 @@
 
 Схема подключения:
 
-3.jpg
+3.
 
 ![img](images/Button_Keypad_4x4_module_(Assembled)_3.jpg)
 
@@ -46,7 +46,7 @@
 
 На обратной стороне клавиатуры  приведены примерные аналоговые значения при нажатии кнопок клавиатуры. 
 
-4.jpg
+4.
 
 ![img](images/Button_Keypad_4x4_module_(Assembled)_4.jpg)
 
@@ -54,7 +54,7 @@
 
 
 
-```
+```cpp
 void setup() {
   // запуск последовательного порта
   Serial.begin(9600);
@@ -74,7 +74,7 @@ void loop() {
 
 Загружаем скетч на плату Arduino, открываем монитор последовательного порта и смотрим значения на аналоговом входе при нажатии клавиш клавиатуры:
 
-5.jpg
+5.
 
  ![img](file:///C:\BOOKS\ROBOTDYN_descriptions\Button_Keypad_4x4_module_(Assembled)\5.jpg)
 
@@ -82,7 +82,7 @@ void loop() {
 
 Схема в сборе:
 
-6.jpg
+6.
 
 ![img](images/Button_Keypad_4x4_module_(Assembled)_6.jpg)
 
@@ -125,7 +125,7 @@ void loop() {
 
 
 
-```
+```cpp
 void setup() {
  // запуск последовательного порта
  Serial.begin(9600);
@@ -186,7 +186,7 @@ int get_button() {
 
 Загружаем скетч на плату Arduino, открываем монитор последовательного порта и смотрим значения на аналоговом входе при нажатии клавиш клавиатуры:
 
-7.jpg
+7.
 
  ![img](images/Button_Keypad_4x4_module_(Assembled)_7.jpg)
 
@@ -216,15 +216,16 @@ int get_button() {
 
 Схема соединений для мини-калькулятора на Arduino UNO, клавиатуре Button Keypad 4x4 module (Assembled) и LCD keypad shield:
 
-8.jpg
+
+8.
 
  ![img](images/Button_Keypad_4x4_module_(Assembled)_8.jpg)
 
 Назначение клавиш клавиатуры в проекте согласно рисунку:
 
-9.jpg
 
 
+9.
 
 ![img](images/Button_Keypad_4x4_module_(Assembled)_9.jpg)
 
@@ -248,7 +249,7 @@ int get_button() {
 
 
 
-```
+```cpp
 // подключение библиотеки для дисплея
 \#include <LiquidCrystal.h>
 // создание экземпляра объекта
@@ -441,7 +442,7 @@ void startover() {
 
 Загружаем скетч на плату Arduino, и начинаем пользоваться мини-калькулятором.
 
-10.jpg
+10.
 
  ![img](images/Button_Keypad_4x4_module_(Assembled)_10.jpg)
 

@@ -7,6 +7,7 @@
 .Documents
 [%collapsible]
 ====
+* *link: !Button_Keypad_4x4_module_(Assembled)[Button_Keypad_4x4_module_(в сборе)]
 * *link:MEGA2560-EthernetW5500[MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104]*
 * *link:Mod-LED-Display-4D-7S-TM1637-30x14mm[Mod-LED-Display-4D-7S-TM1637-30x14mm]*
 * *link:Mod-MatrixLED-8x8-MAX7221[Mod-MatrixLED-8x8-MAX7221]*

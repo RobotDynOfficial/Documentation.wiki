@@ -7,14 +7,15 @@ image:https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/
 .Руководства
 [%collapsible]
 ====
+* *link:Button_Keypad_4x4_module_(Assembled)_RU[Button_Keypad_4x4_module_(Assembled)]
 * *link:MEGA2560-EthernetW5500[MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104]*
 * *link:Mod-LED-Display-4D-7S-TM1637-30x14mm[Mod-LED-Display-4D-7S-TM1637-30x14mm]*
 * *link:Mod-MatrixLED-8x8-MAX7221[Mod-MatrixLED-8x8-MAX7221]*
 ====
- 
+
 
 === Tutorials
- 
+
 // The title attribute is used as
 // clickable text to open the example block.
 .Проекты

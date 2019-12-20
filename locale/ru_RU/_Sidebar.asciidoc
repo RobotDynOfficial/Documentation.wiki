@@ -20,10 +20,5 @@ image:https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/
 .Проекты
 [%collapsible]
 ====
-* *link:Basic-networking-setup-of-ETH-boards[Basic networking setup of ETH boards]*
-* *link:Advanced-Use-Cases-for-RobotDyn-Ethernet-boards[Advanced use cases of ETH boards]*
-* *link:TM1637-7-segment-LED-examples[TM1637 7-segment LED examples]*
-* *link:max7221-8x8-led-examples[MAX7221 8x8 LED matrix examples]*
-* *link:TM1637-7-segment-LED-examples[RTC examples]*
-* *link:max72xx-pong-game[PONG Game with MAX7219 LED Matrix module]*
+* *link:Temperature-Sensor-with-RobotDyn-Uno_RU[Сенсор температуры с логгером на базе Uno]*
 ====

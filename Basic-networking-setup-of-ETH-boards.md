@@ -309,4 +309,4 @@ In the following example Mega ETH will obtain an IP address via DHCP protocol us
 ```
 
 
-<!-- doctype:tutorial sku:6970622936916 -->
+<!-- doctype:tutorial sku:6970622936916,225db671-8d99-11e8-9100-901b0ebb3621 -->

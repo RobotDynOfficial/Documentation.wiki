@@ -79,9 +79,6 @@ Download the sketch to the Arduino board, open the serial port monitor and look 
 Assembled device:
 
 6.
-
-![img](images/Button_Keypad_4x4_module_(Assembled)_6.jpg)
-
 The measurement results (comparison of expected and real values at the analog input when pressing the keys) are presented in the table:
 
 | Button | Expected Value | Actual average | Button | Expected Value | Actual average |
@@ -434,6 +431,5 @@ Download the sketch to the Arduino board, and start using the mini calculator.
 
 10.
 
- ![img](images/Button_Keypad_4x4_module_(Assembled)_10.jpg)
-
+ 
  ![img](images/Button_Keypad_4x4_module_(Assembled)_11.gif)

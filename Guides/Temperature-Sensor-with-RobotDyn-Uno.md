@@ -76,28 +76,29 @@ Connect LED matrices in a chain, SDO->SDI, CLK-CLK, CS->CS, 5V->5V, GND->GND
 
 ```cpp
 
-#include "RTClib.h" //библиотека часов реального времени
-#include <LiquidCrystal_I2C.h>  //библиотека дисплея LCD1602
-#include <Adafruit_BMP280.h>  //библиотека датчика BMP280
-#include <Adafruit_GFX.h> //библиотека вычислений GFX
-#include "TM1637.h" //библиотека сегментного индикатора
-#include "DHT.h"  //библиотека датчика DH11
-#include <SPI.h>  //библиотека шины SPI для работы с SD
-#include <SD.h> //библиотека работы с SD картой
-#include <Max72xxPanel.h> //библиотека матрицы Бегущая строка
+#include "RTClib.h" //Real Time Clock Library
+#include <LiquidCrystal_I2C.h>  //LCD1602 Library
+#include <Adafruit_BMP280.h>  //BMP280 Library
+#include <Adafruit_GFX.h> //Graphics Core Library
+
+#include "TM1637.h" //Segment LED Library
+#include "DHT.h"  //DH11 Sensor Library
+#include <SPI.h>  //SPI Bus Library
+#include <SD.h> //SD Card Library
+#include <Max72xxPanel.h> //LED Matrix Display Library
 
 //#define useSD
 #define useDH11
 //#define useBMP280
 #define useLCD1602
-//#define useTICKER   //бегущая строка
-//#define useSEGMSCR  //сегментный индикатор
+//#define useTICKER   //if using LED Matrix Display
+//#define useSEGMSCR  //if using Segment LED
 
-#define addrLCD       0x38  //адрес дисплея LCD1602
-#define dht11PIN      8    //пин датчика DH11
-#define sdPIN         9       //пин SD
-#define csMtrxPIN     5       //пин Matrix CS
-#define countTicker   4       //количество матриц Бегущая строка
+#define addrLCD       0x38  //LCD1602 address
+#define dht11PIN      8    //DH11 pin
+#define sdPIN         9       //SD pin
+#define csMtrxPIN     5       //Matrix CS pin
+#define countTicker   4       //number of LED Matrix modules in use
 
 String paramStr;
 float temperature;
@@ -134,9 +135,9 @@ RTC_DS1307 RTC;
 void setup(){
   Serial.begin(115200);
   
-  Wire.begin(); //инициализируем шину I2C
+  Wire.begin(); //I2C init
 
-  #ifdef useLCD1602 //инициализируем LCD1602
+  #ifdef useLCD1602 //LCD1602 init
     lcd.init();
     lcd.clear();
     lcd.backlight();
@@ -147,13 +148,13 @@ void setup(){
     tm1637.set(BRIGHT_TYPICAL);
   #endif
 
-  #ifdef useBMP280   //инициализируем BMP280
+  #ifdef useBMP280   //BMP280 init
     if(!bmp280.begin()){
       Serial.println("BMP280 Error");
     }
   #endif
   
-  #ifdef useDH11   //инициализируем DH11
+  #ifdef useDH11   //DH11 init
     dht11.begin();
   #endif
 
@@ -165,7 +166,7 @@ void setup(){
   #endif
 
   RTC.begin();
-  //RTC.adjust(DateTime(__DATE__, __TIME__)); //установить время компьютера
+  //RTC.adjust(DateTime(__DATE__, __TIME__)); //set time to PC clock
   
   if(!RTC.isrunning()){
     Serial.println("RTC Error");

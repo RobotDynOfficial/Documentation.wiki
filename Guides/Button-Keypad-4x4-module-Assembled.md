@@ -76,8 +76,6 @@ Download the sketch to the Arduino board, open the serial port monitor and look 
 
 
 
-Assembled device:
-
 6.
 The measurement results (comparison of expected and real values at the analog input when pressing the keys) are presented in the table:
 

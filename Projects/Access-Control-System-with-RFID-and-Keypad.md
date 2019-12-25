@@ -1,4 +1,4 @@
-# Access system for the room by code and cards
+# Access Control System with RFID and Keypad
 
 This scheme implements access to the premises by code or cards. In the normal state, the lock is closed and it is written on the screen. If the correct card is attached to the card reader or the correct code is entered, a beep sounds and the lock opens. New cards or a new code can be registered through a computer.
 

@@ -29,7 +29,8 @@ TM1637 DISPLAY is a four terminal device. We will describe function of each pin 
 
 ## Software
 
-For using with Arduino use library: [TM1637.h](#https://robotdyn.com/pub/media/0G-00005632==Mod-LED-Display-4D-7S-TM1637-30x14mm/DOCS/TM1637.zip)
+For using with Arduino use library: [TM1637.h](https://github.com/tehniq3/TM1637-display)
+Other classic Arduino libraries, like TM1637.h, TM1637display.h by AVISHORPE and SevenSegmentTM1637.h should work as well.
 
 ## Kit Contents
 

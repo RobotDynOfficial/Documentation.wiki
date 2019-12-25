@@ -2,9 +2,9 @@
 
 In this example we create a simple temperature data logger. We use an inexpensive DHT11 sensor, but you can apply given schematics and sketch to a more precise BMP280 sensor as well, except for the LED matrix due to conflicting interface.
 
-*NB: All temperatures in this article are given in Celsium degrees. To convert these values to the Fahrenheit scale please use the following formula:
+*NB: All temperatures in this article are given in Celsium degrees. To convert these values to the Fahrenheit scale please use the following formula:*
 
-T(°F) = T(°C) × 1.8 + 32*
+*T(°F) = T(°C) × 1.8 + 32*
 
 ## DHT11 Features
 

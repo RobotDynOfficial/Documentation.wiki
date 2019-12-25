@@ -6,6 +6,8 @@ In this example we create a simple temperature data logger. We use an inexpensiv
 
 *T(°F) = T(°C) × 1.8 + 32*
 
+
+
 ## DHT11 Features
 
 * Power: DC 3.5V - 5.5V

@@ -93,10 +93,10 @@ We will need a temperature/humidity sensor to make a digital thermometer/hygrome
 We will use [avishorp's TM1637 library](https://github.com/avishorp/TM1637) in this example.
 The library provides a single class named TM1637Display. An instance of this class provides the following functions:
 
-setSegments - Set the raw value of the segments of each digit
-showNumberDec - Display a decimal number
-showNumberDecEx - Display a decimal number with decimal points or colon
-setBrightness - Sets the brightness of the display
+- setSegments - Set the raw value of the segments of each digit
+- showNumberDec - Display a decimal number
+- showNumberDecEx - Display a decimal number with decimal points or colon
+- setBrightness - Sets the brightness of the display
 
 
 ```cpp

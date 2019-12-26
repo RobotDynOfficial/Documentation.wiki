@@ -117,12 +117,12 @@ Now, knowing the real values at the analog input, we will write a sketch definin
 
 ```cpp
 void setup() {
- // запуск последовательного порта
+ // serial port initialization
  Serial.begin(9600);
 }
 
 void loop() {
- // нажата ли кнопка?
+ // is any button pressed?
  int valueA1=get_button();
  if(valueA1>0) { // если нажатие
    Serial.print("Click button ");
@@ -131,9 +131,9 @@ void loop() {
  } 
 }
 
-// функция определения нажатия кнопки
+// button detection
 int get_button() {
- // получение данных на аналоговом воде A1
+ // get A1 analog input value
  int val=analogRead(A1);
  if(val>1000)
    return 1;
@@ -243,11 +243,11 @@ Sketch Content:
 const int rs = 8, en = 9, d4 = 4, d5 = 5, d6 = 6, d7 = 7;
 LiquidCrystal lcd(8, 9, 4, 5, 6, 7);
 // variables
-int pos=0;   // количество введенных символов
-int buf[32];  // массив для введенных данных
-int endkey=0; // 1 - цифра, 2 - действиеб 3 - результат
+int pos=0;   // number of input characters
+int buf[32];  // buffer storage array
+int endkey=0; // 1 - digit, 2 - action 3 - result
 
-// kay map
+// key map
 // 1,2,3,+
 // 4,5,6,-
 // 7,8,9,/

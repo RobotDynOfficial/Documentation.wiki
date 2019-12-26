@@ -36,40 +36,40 @@ This library uses the standard Wire.h library, which must be included in the ske
 
 Let's write a sketch to determine which keys are pressed on the touch keyboard and output to the serial port. When writing a sketch, we use the TT_TouchKeypadTTP229 library. Sketch Content:
 
-```
+```cpp
 // library connection
 #include "Wire.h"
 #include <TT_TouchKeypadTTP229.h>
 // create an instance
 TT_TouchKeypadTTP229 touchpad;
 
-void setup () {
-   Serial.begin (9600);
+void setup() {
+   Serial.begin(9600);
 }
 
  
 
-void loop () {
+void loop() {
    byte aa, bb = 0;
    // receive data from Capacitive touch TTP229 I2C module
-   touchpad.getKeys (& aa, & bb);
+   touchpad.getKeys(&aa, &bb);
    // print received values
-   printByte (aa);
-   printByte (bb);
-   Serial.println ();
+   printByte(aa);
+   printByte(bb);
+   Serial.println();
    delay (1000);
 }
 
 // byte output function
-void printByte (byte bytePrint) {
+void printByte(byte bytePrint) {
    // pass through the received bits
    for (unsigned int mask = 0x80; mask; mask >> = 1) {
-If (mask & bytePrint) {
-Serial.print ('1');
-}
-Else {
-Serial.print ('0');
-}
+   If (mask & bytePrint) {
+     Serial.print ('1');
+   }
+   else {
+     Serial.print('0');
+     }
    }
 }
 ```
@@ -100,7 +100,7 @@ We will use the following components:
 
 - [LED matrix 8x8](https://robotdyn.com/matrix-led-8x8-module-32x32mm-driver-max7219-7221-red.html) - 1;
 
-- Wires FM - 9.
+- Jumper wires - 9.
 
    
 
@@ -127,7 +127,7 @@ We will use the Max72xxPanel library (http://arduino-kit.ru/scetches/arduino-Max
 
 Each key corresponds to a 2x2 square on the matrix screen. The coordinates will be stored in an array.
 
-```
+```cpp
 // array of display space matching
 // keyboard keys
 struct KOORD {
@@ -135,25 +135,25 @@ struct KOORD {
  int y;
 };
 
-KOORD koords [] [4] = {{{0,0}, {0,1}, {1,0}, {1,1}},
-{{2,0}, {2,1}, {3,0}, {3,1}},
-{{4.0}, {4.1}, {5.0}, {5.1}},
-{{6.0}, {6.1}, {7.0}, {7.1}},
-A.
-{{0.2}, {0.3}, {1.2}, {1.3}},
-{{2,2}, {2,3}, {3,2}, {3,3}},
-{{4.2}, {4.3}, {5.2}, {5.3}},
-{{6.2}, {6.3}, {7.2}, {7.3}},
-     
-{{0.4}, {0.5}, {1.4}, {1.5}},
-{{2,4}, {2,5}, {3,4}, {3,5}},
-{{4.4}, {4.5}, {5.4}, {5.5}},
-{{6.4}, {6.5}, {7.4}, {7.5}},
-A.
-{{0.6}, {0.7}, {1.6}, {1.7}},
-{{2.6}, {2.7}, {3.6}, {3.7}},
-{{4.6}, {4.7}, {5.6}, {5.7}},
-{{6.6}, {6.7}, {7.6}, {7.7}}
+KOORD koords[][4]={{{0,0},{0,1},{1,0},{1,1}},
+​          {{2,0},{2,1},{3,0},{3,1}},
+​          {{4,0},{4,1},{5,0},{5,1}},
+​          {{6,0},{6,1},{7,0},{7,1}},
+​          
+​          {{0,2},{0,3},{1,2},{1,3}},          
+​          {{2,2},{2,3},{3,2},{3,3}},
+​          {{4,2},{4,3},{5,2},{5,3}},
+​          {{6,2},{6,3},{7,2},{7,3}},
+     
+​          {{0,4},{0,5},{1,4},{1,5}},          
+​          {{2,4},{2,5},{3,4},{3,5}},
+​          {{4,4},{4,5},{5,4},{5,5}},
+​          {{6,4},{6,5},{7,4},{7,5}},
+​          
+​          {{0,6},{0,7},{1,6},{1,7}},          
+​          {{2,6},{2,7},{3,6},{3,7}},
+​          {{4,6},{4,7},{5,6},{5,7}},
+​          {{6,6},{6,7},{7,6},{7,7}}          
 };
 ```
 
@@ -161,14 +161,14 @@ A.
 
 After reading the status of the keyboard from the 16 Keys Capacitive touch TTP229 I2C module, we display the squares corresponding to the keys pressed. Sketch Content:
 
-```
-// library connection for TP229
+```cpp
+// library for TP229
 #include "Wire.h"
 #include <TT_TouchKeypadTTP229.h>
 // create an instance of the object
 TT_TouchKeypadTTP229 touchpad;
 
-// connecting libraries for the matrix
+// libraries for the matrix
 #include <SPI.h>
 #include <Adafruit_GFX.h>
 #include <Max72xxPanel.h>
@@ -179,36 +179,37 @@ int numberOfHorizontal = 1;
 // number of matrices vertically
 int numberOfVertical = 1;
 // create an instance of the object
-Max72xxPanel matrix = Max72xxPanel (pinCS, numberOfHorizontal, numberOfVertical);
+Max72xxPanel matrix = Max72xxPanel(pinCS, numberOfHorizontal, numberOfVertical);
 
 // array of display space matching
 // keyboard keys
 struct KOORD {
- int x;
- int y;
+ int x;
+ int y;
 };
-KOORD koords [] [4] = {{{0,0}, {0,1}, {1,0}, {1,1}},
-{{2,0}, {2,1}, {3,0}, {3,1}},
-{{4.0}, {4.1}, {5.0}, {5.1}},
-{{6.0}, {6.1}, {7.0}, {7.1}},
-       
-{{0.2}, {0.3}, {1.2}, {1.3}},
-{{2,2}, {2,3}, {3,2}, {3,3}},
-{{4.2}, {4.3}, {5.2}, {5.3}},
-{{6.2}, {6.3}, {7.2}, {7.3}},
-A.
-{{0.4}, {0.5}, {1.4}, {1.5}},
-{{2,4}, {2,5}, {3,4}, {3,5}},
-{{4.4}, {4.5}, {5.4}, {5.5}},
-{{6.4}, {6.5}, {7.4}, {7.5}},
-A.
-{{0.6}, {0.7}, {1.6}, {1.7}},
-{{2.6}, {2.7}, {3.6}, {3.7}},
-{{4.6}, {4.7}, {5.6}, {5.7}},
-{{6.6}, {6.7}, {7.6}, {7.7}}
+KOORD koords[][4]={{{0,0},{0,1},{1,0},{1,1}},
+​          {{2,0},{2,1},{3,0},{3,1}},
+​          {{4,0},{4,1},{5,0},{5,1}},
+​          {{6,0},{6,1},{7,0},{7,1}},
+       
+​          {{0,2},{0,3},{1,2},{1,3}},          
+​          {{2,2},{2,3},{3,2},{3,3}},
+​          {{4,2},{4,3},{5,2},{5,3}},
+​          {{6,2},{6,3},{7,2},{7,3}},
+​          
+​          {{0,4},{0,5},{1,4},{1,5}},          
+​          {{2,4},{2,5},{3,4},{3,5}},
+​          {{4,4},{4,5},{5,4},{5,5}},
+​          {{6,4},{6,5},{7,4},{7,5}},
+​          
+​          {{0,6},{0,7},{1,6},{1,7}},          
+​          {{2,6},{2,7},{3,6},{3,7}},
+​          {{4,6},{4,7},{5,6},{5,7}},
+​          {{6,6},{6,7},{7,6},{7,7}}          
 };
 
-void setup () {
+
+void setup() {
   // brightness from 0 to 15
   matrix.setIntensity (6);
 }
@@ -217,39 +218,39 @@ void loop () {
   byte aa, bb = 0;
   unsigned int aabb;
   // receive data from Capacitive touch TTP229 I2C module
-  touchpad.getKeys (& aa, & bb);
+  touchpad.getKeys(& aa, & bb);
   // print received values
   aabb = (aa << 8) + bb;
-  printByte (aabb);
+  printByte(aabb);
   // display output
-  printMatrixAll (aabb);
+  printMatrixAll(aabb);
   // pause before the next request
-  delay (500);
+  delay(500);
 }
 
 // function to output keyboard data to the matrix
-void printMatrixAll (unsigned int bytePrint) {
+void printMatrixAll(unsigned int bytePrint) {
   // pass through the received bits
   int i = 0;
   for (unsigned int mask = 0x8000; mask; mask >> = 1) {
-If (mask & bytePrint) {
-PrintMatrixOne (i, 1);
-}
-Else {
-PrintMatrixOne (i, 0);
-}
-I ++;
+    If (mask & bytePrint) {
+      PrintMatrixOne (i, 1);
+    }
+    else {
+     PrintMatrixOne (i, 0);
+    }
+    i++;
   }
   // output all pixels to the matrix
-  matrix.write ();
+  matrix.write();
 }
 
 // data output function for one key per matrix
-void printMatrixOne (int pos, int data) {
+void printMatrixOne(int pos, int data) {
   // 4 positions from the array
   for (int i = 0; i <4; i ++) {
-   // set the pixel value
-   matrix.drawPixel (koords [pos] [i] .x, koords [pos] [i] .y, data);
+    // set the pixel value
+    matrix.drawPixel(koords[pos][i].x, koords[pos][i].y, data);
   }
 }
 ```

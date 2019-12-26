@@ -252,7 +252,7 @@ void printMatrixOne (int pos, int data) {
    matrix.drawPixel (koords [pos] [i] .x, koords [pos] [i] .y, data);
   }
 }
-`` ``
+```
 
 Download the sketch to the Arduino board, and check the operation of the program.
 

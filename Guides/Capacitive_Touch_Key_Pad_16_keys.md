@@ -1,12 +1,12 @@
 # Capacitive Touch Key Pad. 16 keys
 
-Keyboard Capacitive Touch Key Pad 16 keys (https://robotdyn.com/capacitive-touch-key-pad-16-keys.html) consists of 16 4x4 touch buttons. This compact, inexpensive keyboard can connect to any capacitive module. It is a full-featured touch keyboard that can be easily integrated into a professional control system or microcontroller application. Touch panels are numbered 1 to 16 and can be marked with a felt-tip pen. Included: board and jumper and FF wires 150 mm long.
+Capacitive Touch Key Pad 16 keys (https://robotdyn.com/capacitive-touch-key-pad-16-keys.html) features 16 4x4 touch buttons. This compact, inexpensive keyboard can connect to any capacitive touch module. It is a full-featured touch keyboard that can be easily integrated into a professional control system or microcontroller application. Touch panels are numbered 1 to 16 and can be marked with a felt-tip pen. Included: board and jumper and FF wires 150 mm long.
 
 ![img](images/Capacitive_Touch_Key_Pad_16_keys_1.jpg)
 
 ## Connection to Arduino board
 
-Consider connecting a keyboard to an Arduino board. To connect, we will use a 16-key capacitive touch module 16 Keys Capacitive touch TTP229 I2C module (https://robotdyn.com/16-keys-capacitive-touch-ttp229-i2c-module.html), which is connected to the microcontroller via the I2C bus .
+Consider connecting a keyboard to an Arduino board. To connect, we will use a [16-key capacitive touch TTP229 I2C module](https://robotdyn.com/16-keys-capacitive-touch-ttp229-i2c-module.html), which is connected to the microcontroller via the I2C bus .
 
 ![img](images/Capacitive_Touch_Key_Pad_16_keys_2.jpg) Connection according to the connection diagram:
 
@@ -16,7 +16,7 @@ Consider connecting a keyboard to an Arduino board. To connect, we will use a 16
 
 ## Software
 
-For work, it is convenient to use the TT_TouchKeypadTTP229 library, which can be downloaded from the link
+TT_TouchKeypadTTP229 library can be downloaded from the link
 
 [https://github.com/TinkerYpsi/TT_TouchKeypadTTP229/archive/master.zip](https://github.com/TinkerYpsi/TT_TouchKeypadTTP229/archive/master.zip)
 
@@ -123,7 +123,7 @@ Component connection diagram:
 
  
 
-When programming, we will use the Max72xxPanel library (http://arduino-kit.ru/scetches/arduino-Max72xxPanel-master.zip). In addition, you need to install the Adafruit-GFX-Library, which is necessary for displaying graphic primitives on displays.
+We will use the Max72xxPanel library (http://arduino-kit.ru/scetches/arduino-Max72xxPanel-master.zip). In addition, you need to install the Adafruit-GFX-Library, which is necessary for displaying graphic primitives on displays.
 
 Each key corresponds to a 2x2 square on the matrix screen. The coordinates will be stored in an array.
 

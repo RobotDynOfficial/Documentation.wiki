@@ -2,17 +2,17 @@
 
 Keyboard Capacitive Touch Key Pad 16 keys (https://robotdyn.com/capacitive-touch-key-pad-16-keys.html) consists of 16 4x4 touch buttons. This compact, inexpensive keyboard can connect to any capacitive module. It is a full-featured touch keyboard that can be easily integrated into a professional control system or microcontroller application. Touch panels are numbered 1 to 16 and can be marked with a felt-tip pen. Included: board and jumper and FF wires 150 mm long.
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_1.jpg)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_1.jpg)
 
 ## Connection to Arduino board
 
 Consider connecting a keyboard to an Arduino board. To connect, we will use a 16-key capacitive touch module 16 Keys Capacitive touch TTP229 I2C module (https://robotdyn.com/16-keys-capacitive-touch-ttp229-i2c-module.html), which is connected to the microcontroller via the I2C bus .
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_2.jpg) Connection according to the connection diagram:
+![img](images/Capacitive_Touch_Key_Pad_16_keys_2.jpg) Connection according to the connection diagram:
 
  
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_3.jpg)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_3.jpg)
 
 ## Software
 
@@ -76,11 +76,11 @@ Serial.print ('0');
 
 We load the sketch onto the Arduino board, open the serial port monitor and look at the keyboard status output using the 1-16 button (1 - pressed, 0 - pressed):
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_4.jpg)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_4.jpg)
 
  
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_5.jpg)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_5.jpg)
 
  
 
@@ -111,11 +111,11 @@ Component connection diagram:
 
  
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_6.jpg)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_6.jpg)
 
  
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_7.jpg)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_7.jpg)
 
  
 
@@ -256,4 +256,4 @@ void printMatrixOne (int pos, int data) {
 
 Download the sketch to the Arduino board, and check the operation of the program.
 
-![img](images\Capacitive_Touch_Key_Pad_16_keys_8.gif)
+![img](images/Capacitive_Touch_Key_Pad_16_keys_8.gif)

@@ -1,10 +1,10 @@
-# [Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html) with PoE — Overview
+# [Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html) with PoE — Обзор
 
 ![ ](images/nano-v3-ethernet-shield-w5500-overview_1.jpg)
 
 ## Плата (Board)
 
-Плата **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** предназначена для работы в паре с контроллером **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** и позволяет добавлять в ваши проекты поддержку работы с Ethernet сетью. Особенностью данного решения являются миниатюрные размеры и возможность легко добавить сетевую поддержу в ваш проект на **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** — для этого достаточно просто соединить вместе «бутербродом» плату контроллера и сетевого шилда — и ваш сервер готов\! Останется только загрузить соответствующую прошивку и вы сможете управлять и обмениваться данными как с вашим сервером, так и с компьютерами в локальной сети и интернете.
+Плата **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** предназначена для работы в паре с контроллером **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** и позволяет добавлять в ваши проекты поддержку работы с Ethernet сетью. Особенностью данного решения являются миниатюрные размеры и возможность легко добавить сетевую поддержу в ваш проект на **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** — для этого достаточно просто соединить вместе «бутербродом» плату контроллера и сетевого шилда — и ваш сервер готов! Останется только загрузить соответствующую прошивку и вы сможете управлять и обмениваться данными как с вашим сервером, так и с компьютерами в локальной сети и интернете.
 
 ![ ](images/nano-v3-ethernet-shield-w5500-overview_2.jpg)
 

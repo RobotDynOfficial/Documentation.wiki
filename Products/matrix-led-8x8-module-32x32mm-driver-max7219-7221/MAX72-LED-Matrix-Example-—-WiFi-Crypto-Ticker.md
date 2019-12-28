@@ -285,4 +285,4 @@ void loop() {
 
 ## Results
 
-![](images/MAX72-LED-Matrix-Example-—-WiFi-Crypto-Ticker_4.gif)
+![](https://raw.githubusercontent.com/wiki/RobotDynOfficial/Documentation/images/MAX72-LED-Matrix-Example-%E2%80%94-WiFi-Crypto-Ticker_4.gif)

@@ -4,6 +4,7 @@ In this example we build a fancy gadget: standalone WiFi device that can display
 
 ## MCU
 
+<img align="right" width=300 src="images/MAX72-LED-Matrix-Example-—-WiFi-Crypto-Ticker_1.jpg">
 
 We will use **[RobotDyn WiFi D1 MINI](https://robotdyn.com/wifi-d1-mini-esp8266-dev-board-usb-ch340g.html)** microcontroller. This tiny board is a full-featured microcontroller with WiFi capability. It can be programmed in Arduino IDE with C++ or MicroPython. In this example we will use Arduino IDE and C++.
 

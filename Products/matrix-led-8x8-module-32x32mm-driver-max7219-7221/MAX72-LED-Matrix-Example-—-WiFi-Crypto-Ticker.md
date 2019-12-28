@@ -31,7 +31,7 @@ You only need to connect the MCU to the first of the matrices and solder the mat
 |D8|CS|
 |D5|SCL|
 
-![](images/MAX72-LED-Matrix-Example-%E2%80%94-WiFi-Crypto-Ticker_3.png)
+![](https://raw.githubusercontent.com/wiki/RobotDynOfficial/Documentation/images/MAX72-LED-Matrix-Example-%E2%80%94-WiFi-Crypto-Ticker_3.png)
 
 ## Network set-up
 

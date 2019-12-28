@@ -60,11 +60,9 @@ Set the correct number of LED matrix modules in the chain in `#define MAX_DEVICE
 #include <SPI.h>
 #include <stdio.h>
 
-
-// Define the number of devices we have in the chain and the hardware interface
-// NOTE: These pin numbers will probably not work with your hardware and may
-// need to be adapted
 #define HARDWARE_TYPE MD_MAX72XX::GENERIC_HW
+
+// Define the number of devices we have in the chain:
 #define MAX_DEVICES 4
 
 #define CLK_PIN   D5 // or SCK

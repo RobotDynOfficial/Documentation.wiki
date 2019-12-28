@@ -13,7 +13,7 @@ We will use **[RobotDyn WiFi D1 MINI](https://robotdyn.com/wifi-d1-mini-esp8266-
 
 ## MAX7219/7221 LED Matrix
 
-<img align="left" width=250 src="https://raw.githubusercontent.com/wiki/RobotDynOfficial/Documentation/images/MAX72-LED-Matrix-Example-%E2%80%94-WiFi-Crypto-Ticker_2.jpg">
+<img align="right" width=250 src="https://raw.githubusercontent.com/wiki/RobotDynOfficial/Documentation/images/MAX72-LED-Matrix-Example-%E2%80%94-WiFi-Crypto-Ticker_2.jpg">
 MAX7219/7221 LED matrix driver chip allows to control a LED matrix module with only 5 SPI pins, whereas raw LED matrix would require 8(rows)+8(columns)+1(GND)=17 pins! But not only that, you can daisy-chain LED matrix modules and still need only 5 pins to control them!
 <br/>
 <br/>

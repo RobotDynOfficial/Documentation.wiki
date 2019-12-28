@@ -355,3 +355,17 @@ void beep (int del) {tone (beepPin, 230, del);}
 
 
 ```
+
+## Results
+
+Invalid code:
+![](images/Access-Control-System-with-RFID-and-Keypad_4.gif)
+
+Invalid card:
+![](images/Access-Control-System-with-RFID-and-Keypad_5.gif)
+
+Valid code:
+![](images/Access-Control-System-with-RFID-and-Keypad_6.gif)
+
+Valid card:
+![](images/Access-Control-System-with-RFID-and-Keypad_7.gif)

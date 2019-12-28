@@ -357,3 +357,17 @@ void beep(int del){tone(beepPin, 230, del);}
 
 
 ```
+
+## Результаты
+
+Неверный код:
+![](images/Access-Control-System-with-RFID-and-Keypad_4.gif)
+
+Неверная карта:
+![](images/Access-Control-System-with-RFID-and-Keypad_5.gif)
+
+Правильный код:
+![](images/Access-Control-System-with-RFID-and-Keypad_6.gif)
+
+Правильная карта:
+![](images/Access-Control-System-with-RFID-and-Keypad_7.gif)

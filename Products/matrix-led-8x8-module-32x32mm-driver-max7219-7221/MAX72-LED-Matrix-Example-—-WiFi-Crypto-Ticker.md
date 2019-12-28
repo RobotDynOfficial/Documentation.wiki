@@ -7,6 +7,9 @@ In this example we build a fancy gadget: standalone WiFi device that can display
 <img align="right" width=250 src="https://raw.githubusercontent.com/wiki/RobotDynOfficial/Documentation/images/MAX72-LED-Matrix-Example-%E2%80%94-WiFi-Crypto-Ticker_1.jpg">
 
 We will use **[RobotDyn WiFi D1 MINI](https://robotdyn.com/wifi-d1-mini-esp8266-dev-board-usb-ch340g.html)** microcontroller. This tiny board is a full-featured microcontroller with WiFi capability. It can be programmed in Arduino IDE with C++ or MicroPython. In this example we will use Arduino IDE and C++.
+<br/>
+<br/>
+<br/>
 
 ## MAX7219/7221 LED Matrix
 

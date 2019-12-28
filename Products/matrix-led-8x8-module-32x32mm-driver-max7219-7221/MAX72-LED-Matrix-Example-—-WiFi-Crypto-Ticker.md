@@ -282,3 +282,7 @@ void loop() {
 }
 
 ```
+
+## Results
+
+![](images/MAX72-LED-Matrix-Example-—-WiFi-Crypto-Ticker_4.gif)

@@ -16,7 +16,8 @@ To program this board with Arduino IDE make sure to set it up for 8266 controlle
 MAX7219/7221 LED matrix driver chip allows to control a LED matrix module with only 5 SPI pins, whereas raw LED matrix would require 8(rows)+8(columns)+1(GND)=17 pins! But not only that, you can daisy-chain LED matrix modules and still need only 5 pins to control them! In this example we've soldered a chain of 4 LED modules, but if you wish, you can add more. Just change 
 ```cpp
 #define MAX_DEVICES 4
-``` accordingly.
+```
+accordingly.
 
 ## Wiring
 

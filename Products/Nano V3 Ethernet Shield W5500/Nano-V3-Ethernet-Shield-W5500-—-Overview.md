@@ -37,7 +37,7 @@ On the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethe
 
 ## Programming
 
-Programming **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** goes without any problems and is carried out in the usual Arduino style: connect Ethernet library to the project and write your code or modify the code from the examples that come bundled with this library or use free code of one of the many Open Source projects for Arduino.
+Programming **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** is hassle-free in the usual Arduino style: connect Ethernet library to the project and write your code or modify the code from the examples that come bundled with this library or use free code of one of the many Open Source projects for Arduino.
 
 You can use the [Ethernet2](https://github.com/adafruit/Ethernet2) library or its more advanced successor [Ethernet3](https://github.com/sstaub/Ethernet3) with this board.
 

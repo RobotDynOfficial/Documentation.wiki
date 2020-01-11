@@ -4,7 +4,7 @@
 
 ## Board
 
-The board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** is designed to work in conjunction with the controller **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** and allows you to add support for working with Ethernet networks to your projects. A feature of this solution is its miniature size and the ability to add network support to your project easily - just connect a controller board and a network shield as a “sandwich” - and your server is ready! All that remains is to download the appropriate firmware, and you will be able to manage and exchange data with both your server and computers on the local network and the Internet.
+The board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** is designed to work in conjunction with the controller **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** and allows you to add Ethernet networking support to your projects. A feature of this solution is its miniature size and the ability to add network support to your project easily - just connect a controller board and a network shield as a “sandwich” - and your server is ready! All that remains is to download the appropriate firmware, and you will be able to manage and exchange data with both your server and computers on the local network and the Internet.
 
 ![](images/nano-v3-ethernet-shield-w5500-overview_2.jpg)
 

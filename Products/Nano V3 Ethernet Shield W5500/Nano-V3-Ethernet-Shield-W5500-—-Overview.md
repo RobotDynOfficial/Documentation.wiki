@@ -4,13 +4,13 @@
 
 ## Board
 
-The board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** is designed to work in conjunction with the controller **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** and allows you to add support for working with Ethernet networks to your projects. A feature of this solution is its miniature size and the ability to easily add network support to your project - simply connect the controller board and network shield together as a “sandwich” - and your server is ready! All that remains is to download the appropriate firmware and you will be able to manage and exchange data with both your server and computers on the local network and the Internet.
+The board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** is designed to work in conjunction with the controller **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)** and allows you to add support for working with Ethernet networks to your projects. A feature of this solution is its miniature size and the ability to add network support to your project easily - just connect a controller board and a network shield as a “sandwich” - and your server is ready! All that remains is to download the appropriate firmware, and you will be able to manage and exchange data with both your server and computers on the local network and the Internet.
 
 ![](images/nano-v3-ethernet-shield-w5500-overview_2.jpg)
 
-## Chip WIZnet W5500
+## WIZnet W5500 Chip
 
-Fast network chip **WIZnet W5500** supports up to 8 simultaneous sockets and has a hardware implementation of the network stack allows you to create powerful and reliable network applications: various servers, network clients, etc., and also allows you to work with most modern, relevant network protocols.
+Fast network chip **WIZnet W5500** supports up to 8 simultaneous sockets and has a hardware implementation of the network stack that allows you to create robust and reliable network applications: various servers, network clients, etc., and also allows you to work with most modern, relevant network protocols.
 
 ### W5500 Specifications
 
@@ -25,7 +25,7 @@ Fast network chip **WIZnet W5500** supports up to 8 simultaneous sockets and has
 
 ## PoE Support
 
-For those cases where power supply to your controller is difficult or impossible, the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** supports power supply according to **PoE** standard. Support is provided using a small adapter that plugs into a dedicated connector on the side of the Ethernet Shield board.
+For those cases where power supply to your controller is difficult or impossible, the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** supports power supply according to **PoE** standard.   A small adapter that plugs into a dedicated connector on the side of the Ethernet Shield board provides support for this.
 
 There are boards **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** both with and without **PoE module**  - you can choose the option that is best suited for the implementation of your project.
 
@@ -33,11 +33,11 @@ There are boards **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-
 
 ## Improved Power Supply
 
-On the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** a powerful 3.3 V power regulator is installed, designed for a load of up to 0.8A, which allows you to freely power both the WIZnet W5500 network interface chip itself and additionally plug-in modules. High-quality power supply is the key to the stable and trouble-free operation of your network projects on the [Nano V3 Ethernet Shield W5500] shield (https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html).
+On the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** a powerful 3.3 V power regulator is installed, designed for a load of up to 0.8A, which allows you to freely power both the WIZnet W5500 network interface chip itself and additional plug-in modules. A high-quality power supply is a key to the stable and trouble-free operation of your network projects on the [Nano V3 Ethernet Shield W5500] shield (https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html).
 
 ## Programming
 
-Programming **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** goes without any problems and is carried out in the usual Arduino style: connect Ethernet library to the project and write your code or modify the code from the examples that come bundled with this library. Or use the free code of one of the many Open Source projects for Arduino.
+Programming **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** goes without any problems and is carried out in the usual Arduino style: connect Ethernet library to the project and write your code or modify the code from the examples that come bundled with this library or use free code of one of the many Open Source projects for Arduino.
 
 You can use the [Ethernet2](https://github.com/adafruit/Ethernet2) library or its more advanced successor [Ethernet3](https://github.com/sstaub/Ethernet3) with this board.
 
@@ -45,7 +45,7 @@ You can use the [Ethernet2](https://github.com/adafruit/Ethernet2) library or it
 
 **5** reasons why you should pay attention to the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** and use it in your projects:
 
-1 **Unique design** This is the original RobotDyn development, which has no analogues both in concept and in technical capabilities.
+1 **Unique design** This is the original RobotDyn development, which has no analogs both in concept and in technical capabilities.
 
 2 **Miniature dimensions** Ethernet Shield is specially designed to work with a miniature board [RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html) and allows you to build a fast and functional server for your projects in one go.
 
@@ -61,7 +61,7 @@ To get started with **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-
 
 1 The board itself [Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)
 2 Controller board [RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)
-3 Micro USB cable for connecting to a computer
+3 A micro USB cable for connecting to a computer
 4 Ethernet network cable to connect to your local network
 
-The procedure is as follows: you connect the “sandwich” of the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** and **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)**, connect the Ethernet network cable to the shield and the USB cable to the corresponding connector on the microcontroller. That's all, now you can program the system and work with your new network project.
+The procedure is as follows: you connect the “sandwich” of the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** and **[RobotDyn Nano V3](https://robotdyn.com/nano-v3-atmega-328-usb-ttl-ch340g-micro-usb.html)**, connect the Ethernet network cable to the shield and the USB cable to the corresponding connector on the microcontroller. That's all. Now you can program the system and work with your new network project.

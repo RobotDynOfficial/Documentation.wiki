@@ -33,7 +33,7 @@ There are boards **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-
 
 ## Improved Power Supply
 
-On the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** a powerful 3.3 V power regulator is installed, designed for a load of up to 0.8A, which allows you to freely power both the WIZnet W5500 network interface chip itself and additional plug-in modules. A high-quality power supply is a key to the stable and trouble-free operation of your network projects on the [Nano V3 Ethernet Shield W5500] shield (https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html).
+On the board **[Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html)** a powerful 3.3 V power regulator is installed, designed for a load of up to 0.8A, which allows you to freely power both the WIZnet W5500 network interface chip itself and additional plug-in modules. A high-quality power supply is a key to the stable and trouble-free operation of your network projects on the [Nano V3 Ethernet Shield W5500](https://robotdyn.com/nano-v3-ethernet-shield-w5500-v2.html).
 
 ## Programming
 

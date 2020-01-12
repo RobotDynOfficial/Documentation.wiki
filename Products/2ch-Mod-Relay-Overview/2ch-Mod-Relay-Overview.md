@@ -5,7 +5,7 @@ The relay module is a 2-channel logically operated switch that allows you to tur
 This relay is galvanically isolated, i.e., there is no electrical connection between the low voltage circuit operated by the microcontroller logic and the high power circuit. The relay protects MCU from AC cirquit.
 The each channel in the module has three connections named NC, COM, and NO. Depending on the input signal trigger mode, the jumper cap can be placed at high level effective mode which ‘closes’ the normally open (NO) switch at high level input andat low level effective mode which operates the same but at low level input.
 ## Specifications
-* On-board EL817 photoelectric coupler with photoelectric isolating antiinterference ability strong
+* On-board EL817 photoelectric coupler with strong photoelectric anti-interference isolating ability 
 * On-board 5V, 10A / 250VAC, 10A / 30VDC relays
 * Endurance: 100000 cycles
 * Module can be directly and MCU I/O link, with the output signal indicator

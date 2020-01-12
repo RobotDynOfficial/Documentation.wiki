@@ -1,7 +1,7 @@
 [cols="^.>,^.<" options="header"]
 |===
-{set:cellbgcolor:gray}
 |image:images/us.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home]{set:cellbgcolor:gray}
+{set:cellbgcolor:gray}
 |image:images/ru.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home-ru_RU]
 |===
 == RobotDyn Products

@@ -12,7 +12,7 @@ The each channel in the module has three connections named NC, COM, and NO. Depe
 * Module with diode current protection, short response time
 * PCB Size: 45.8mm x 32.4mm
 ## Pin Configuration
-![](images/2ch-Mod-Relay-Overview_3.jpg)
+![](images/2ch-Mod-Relay-Overview_2.jpg)
 1. SGND: ground
 2. IN2: high/low output
 3. IN1: high/low output

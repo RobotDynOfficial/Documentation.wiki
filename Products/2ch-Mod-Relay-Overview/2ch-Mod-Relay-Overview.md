@@ -1,6 +1,6 @@
 # 2 CHANNEL 5V 10A RELAY MODULE
 ![](images/2ch-Mod-Relay-Overview_1.jpg)
-##Description
+## Description
 The relay module is a 2-channel logically operated switch that allows you to turn on or off a circuit that operates at voltage and/or current much higher than a microcontroller could handle, most oftenly 110-220V AC cirquits of up to 10A or even more.
 This relay is galvanically isolated, i.e., there is no electrical connection between the low voltage circuit operated by the microcontroller logic and the high power circuit. The relay protects MCU from AC cirquit.
 The each channel in the module has three connections named NC, COM, and NO. Depending on the input signal trigger mode, the jumper cap can be placed at high level effective mode which ‘closes’ the normally open (NO) switch at high level input andat low level effective mode which operates the same but at low level input.

@@ -1,4 +1,4 @@
-[cols="v.>,^.<" options="header"]
+[cols="^.>,v.<" options="header"]
 |===
 |image:images/us.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home]{set:cellbgcolor:gray}
 |image:images/ru.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home-ru_RU]{set:cellbgcolor:gray}

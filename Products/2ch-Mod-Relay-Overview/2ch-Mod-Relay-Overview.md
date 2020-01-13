@@ -59,8 +59,3 @@ pin. Pin number will be based on the actual program code.
 2. After hardware connection, insert the sample sketch into the Arduino IDE.
 3. Using a USB cable, connect the ports from the microcontroller to the computer.
 4. Upload the program.
-Testing Results
-The figures below shows an alternate switching of the two relays
-every 4 seconds. A tick sound and a red LED would be observed. 
-![](images/2ch-Mod-Relay-Overview_5.jpg)
-![](images/2ch-Mod-Relay-Overview_6.jpg)

@@ -21,6 +21,7 @@ The each channel in the module has three connections named NC, COM, and NO. Depe
 
 ## Wiring Diagram
 ![](images/2ch-Mod-Relay-Overview_3.jpg)
+![](images/2ch-Mod-Relay-Overview_3.png)
 
 ## Schematic Diagram
 ![](images/2ch-Mod-Relay-Overview_4.png)

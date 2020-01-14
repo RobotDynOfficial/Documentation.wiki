@@ -59,6 +59,7 @@ In this example we create a simple temperature data logger. We use an inexpensiv
 
 Connect LED matrices in a chain, SDO->SDI, CLK-CLK, CS->CS, 5V->5V, GND->GND
 
+![](images/Temperature-Sensor-with-RobotDyn-Uno_Wiring.jpg)
 
 ## Software Libraries
 

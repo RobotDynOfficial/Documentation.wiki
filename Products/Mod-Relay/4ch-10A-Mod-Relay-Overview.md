@@ -1,18 +1,25 @@
 # 4 CHANNEL 5V RELAY MODULE
-![](images/4ch-10A-Mod-Relay-Overview.jpg)
+
+![](images/4ch-10A-Mod-Relay-Overview_1.jpg)
+
 ## Description
+
 The relay module is a 4-channel logically operated switch that allows you to turn on or off a circuit that operates at voltage and/or current much higher than a microcontroller could handle, 110-220V AC / 10A for this particular module.
 This relay is galvanically isolated, i.e., there is no electrical connection between the low voltage circuit operated by the microcontroller logic and the high power circuits. The relay protects MCU from AC cirquit. However, if you wand to use common ground for MCU and the signal ground make sure the jumper is placed on the GND=SGND pins, remove otherwise.
-This module has 3 relays with three connections each named NC, COM, and NO. Depending on the input signal each relay will switch from CLOSED (connected) at LOW to OPEN (disconnected) at HIGH.
+This module has 4 relays with three connections each named NC, COM, and NO. Depending on the input signal each relay will switch from CLOSED (connected) at LOW to OPEN (disconnected) at HIGH.
 
 ## Specifications
+
 * On-board EL817 photoelectric coupler with strong photoelectric anti-interference isolating ability 
 * 4 on-board 5V, 10A / 250VAC, 10A / 30VDC relays
 * Endurance: 100000 cycles
 * Module has diode current protection, short response time
 * PCB Size: 77.5mm x 52.5mm
+
 ## Pin Configuration
-![](images/1ch-30A-Mod-Relay-Overview_2.jpg)
+
+![](images/4ch-10A-Mod-Relay-Overview_2.jpg)
+
 1. SGND: ground
 2. IN1: control signal
 3. IN2: control signal
@@ -22,11 +29,12 @@ This module has 3 relays with three connections each named NC, COM, and NO. Depe
 7. VCC: 5V DC
 
 ## Wiring Diagram
-![](images/1ch-30A-Mod-Relay-Overview_3.jpg)
-![](images/1ch-30A-Mod-Relay-Overview_3.png)
+
+![](images/4ch-10A-Mod-Relay-Overview_3.jpg)
+![](images/4ch-10A-Mod-Relay-Overview_3.png)
 
 ## Schematic Diagram
-![](images/1ch-30A-Mod-Relay-Overview_4.png)
+![](images/4ch-10A-Mod-Relay-Overview_4.png)
 
 ## Sample Sketch
 

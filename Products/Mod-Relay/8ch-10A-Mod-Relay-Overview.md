@@ -1,6 +1,6 @@
 # 8 CHANNEL 5V RELAY MODULE
 
-![](images/8ch-10A-Mod-Relay-Overview.jpg)
+![](images/8ch-10A-Mod-Relay-Overview_1.jpg)
 
 ## Description
 

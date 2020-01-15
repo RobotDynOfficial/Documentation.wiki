@@ -1,6 +1,6 @@
 # 2 CHANNEL 5V RELAY MODULE
 
-![](images/2ch-Mod-Relay-Overview.jpg)
+![](images/2ch-Mod-Relay-Overview_1.jpg)
 
 ## Description
 
@@ -23,12 +23,6 @@ This module has 3 relays with three connections each named NC, COM, and NO. Depe
 1. SGND: ground
 2. IN1: control signal
 3. IN2: control signal
-4. IN3: control signal
-5. IN4: control signal
-6. IN5: control signal
-7. IN6: control signal
-8. IN7: control signal
-9. IN8: control signal
 6. GND: ground
 7. VCC: 5V DC
 

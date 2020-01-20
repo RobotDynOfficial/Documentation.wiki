@@ -1,4 +1,4 @@
-# 1 CHANNEL 5V 30A RELAY MODULE
+# 1 CHANNEL 5V (input) 30A (output) RELAY MODULE
 ![](images/1ch-30A-Mod-Relay-Overview_1.jpg)
 ## Description
 The relay module is a 1-channel logically operated switch that allows you to turn on or off a circuit that operates at voltage and/or current much higher than a microcontroller could handle, 110-220V AC / 30A for this particular module.
@@ -11,7 +11,7 @@ This module has three connections named NC, COM, and NO. Depending on the input 
 * On-board 5V, 30A / 250VAC, 30A / 30VDC relay
 * Endurance: 100000 cycles
 * Module has diode current protection, short response time
-* PCB Size: 71mm x 31mm
+* PCB Size: 71mm x 27.5mm
 ## Pin Configuration
 ![](images/1ch-30A-Mod-Relay-Overview_2.jpg)
 1. SGND: ground

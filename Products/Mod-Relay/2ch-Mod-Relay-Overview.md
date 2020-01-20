@@ -14,7 +14,7 @@ This module has 3 relays with three connections each named NC, COM, and NO. Depe
 * 2 on-board 5V, 10A / 250VAC, 10A / 30VDC relays
 * Endurance: 100000 cycles
 * Module has diode current protection, short response time
-* PCB Size: 77.5mm x 52.5mm
+* PCB Size: 52.5mm x 44.5mm
 
 ## Pin Configuration
 
@@ -64,7 +64,7 @@ The components to be used are:
 
 1. Connect the components based on the figure shown in the wiring diagram using
 pin connectors. VCC and COM pin is connected to the 5V power supply, GND
-pin is connected to the GND, IN1 to IN8 pins are connected to the digital I/O
+pin is connected to the GND, IN1 and IN2 pins are connected to the digital I/O
 pins. Pin numbers are based on the actual program code.
 2. After hardware connection, insert the sample sketch into the Arduino IDE.
 3. Using a USB cable, connect the ports from the microcontroller to the computer.

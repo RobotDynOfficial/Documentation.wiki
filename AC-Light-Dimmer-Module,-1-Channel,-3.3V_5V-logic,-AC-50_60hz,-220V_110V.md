@@ -3,6 +3,9 @@
 A [RobotDyn AC Dimmer Module](https://robotdyn.com/catalogsearch/result/?q=dimmer) lets you control the amount of electrical power supplied to a 110/220V AC circuit in a very efficient way. Dimmers are used, e.g., to tune the brightness of electric lighting or control speed of an AC electric motor, etc. 
 Whereas in a low-voltage circuit, you could use a potentiometer for a similar purpose, in a high-power circuit, it is ineffective, as potentiometer dissipates the extra electrical power in the form of heat. At the same time, a dimmer takes as much electrical power from a source as needed. This efficiency is achieved by using a powerful logically-controlled semiconductor component, Triac, that opens, i.e., becomes conducive for specific parts of time when the source AC voltage passes certain parts of its periodical change, for example, from 0 to 1/2 of its maximum voltage, and breaks the circuit when the voltage passes its higher-value phase.
 
+![](images/AC-Light-Dimmer-Module-3.3V_5V-logic-AC-50_60hz-220V_110V_2.jpg)
+*Waveform of the output voltage of a thyristor dimmer set for 60 volts RMS output, with 120 V input. The red trace shows the output device switching on about 5.5 ms after the input (blue) voltage crosses zero. Switching the thyristor on earlier in each half cycle gives a higher output voltage and brighter lights.*
+
 Lately, dimmers have become a popular component of smart home systems. For example, when you need to change the light brightness smoothly. The lamp is slowly turning ON or OFF, creating a comfortable atmosphere. Dimmer works most effectively with incandescent and ***dimmable*** LED lamps. It gets less stable with low brightness dimmable LED lamps, but with moderate and high brightness, it will perform a solid job. Note that luminescent lamps (gas discharge lamps) and any devices powered through impulse AC/DC adaptors and some other types of electrical devices and circuits do not support dimming.
 
 ## Features

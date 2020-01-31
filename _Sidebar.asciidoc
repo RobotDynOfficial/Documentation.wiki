@@ -9,12 +9,12 @@
 .Modules
 [%collapsible]
 ====
-    .Relays&Switches
-    [%collapsible]
-    =====
-    * *link:Button-Keypad-4x4-module-Assembled[Button_Keypad_4x4_module_(Assembled)]*
-    * *link:MEGA2560-EthernetW5500[MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104]*
-    =====
+.Relays&Switches
+[%collapsible]
+=====
+* *link:Button-Keypad-4x4-module-Assembled[Button_Keypad_4x4_module_(Assembled)]*
+* *link:MEGA2560-EthernetW5500[MEGA 2560 ETH, R3, ATmega2560+W5500, Micro-SD card reader, USB-UART CP2104]*
+=====
 .Other
 [%collapsible]
 =====

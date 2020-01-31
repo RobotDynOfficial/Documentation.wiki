@@ -1,10 +1,4 @@
 [sidebar]
-.Related information
---
-This is aside text.
-
-It is used to present information related to the main content.
---
 [cols="^.>,^.<" options="header"]
 |===
 |image:images/us.png[link=https://github.com/RobotDynOfficial/Documentation/wiki/Home]{set:cellbgcolor:gray}

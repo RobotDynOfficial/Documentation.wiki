@@ -1,19 +1,23 @@
 === Welcome to RobotDyn Documentation Wiki!
 
 ==== RobotDyn Products Documentation
-
+[width="100%"]
 |===========================
 |3D printing|Electronic Components|Modules
 |===========================
+[width="100%"]
 |===========================
 |Arduino-compatible|Ethernet & Wi-Fi|Motors
 |===========================
+[width="100%"]
 |===========================
 |Cables|KITs|Power
 |===========================
+[width="100%"]
 |===========================
 |Development boards|MCU-PRO|Prototyping
 |===========================
+[width="100%"]
 |===========================
 |Displays|MicroPython|Sensors
 |===========================

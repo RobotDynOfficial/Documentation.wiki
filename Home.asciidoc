@@ -4,9 +4,17 @@
 
 |===========================
 |3D printing|Electronic Components|Modules
+|===========================
+|===========================
 |Arduino-compatible|Ethernet & Wi-Fi|Motors
+|===========================
+|===========================
 |Cables|KITs|Power
+|===========================
+|===========================
 |Development boards|MCU-PRO|Prototyping
+|===========================
+|===========================
 |Displays|MicroPython|Sensors
 |===========================
 

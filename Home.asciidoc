@@ -2,7 +2,6 @@
 
 ==== RobotDyn Products Documentation
 
-[frame="topbot",grid="none"]
 |===========================
 |3D printing|Electronic Components|Modules
 |Arduino-compatible|Ethernet & Wi-Fi|Motors
@@ -13,30 +12,3 @@
 
 
 ==== Tutorials and Guides
-++++
-<style>
-.col {-moz-column-count: 2;-webkit-column-count: 2;column-count: 2;}
-</style>
-++++
-
-[col]
---
-This
-
-Is 
-
-Multicolumn 
-
-text
---
-
-[col]
---
-This
-
-Is 
-
-Multicolumn 
-
-text
---

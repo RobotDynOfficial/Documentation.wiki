@@ -55,6 +55,51 @@ Ratiometric output from a supply voltage
 |Fire and Electric Shock|UL 60950-1:2003|
 | |EN 60950-1:2001|
 
+## Example Code
+
+We use the EmonLib library from openenergymonitor.org that allows to convert the raw data from analog input into useful values.
+
+```cpp
+// EmonLibrary examples openenergymonitor.org, Licence GNU GPL V3
+
+#include "EmonLib.h"                   // Include Emon Library
+EnergyMonitor emon1;                   // Create an instance
+
+void setup()
+{  
+  Serial.begin(9600);
+  
+  emon1.current(1, 5);             // Current: input pin, calibration.
+}
+
+void loop()
+{
+  double Irms = emon1.calcIrms(1480);  // Calculate Irms only
+  
+
+  Serial.print("Current : ");
+  Serial.print(Irms);              // Irms
+    Serial.println(" mA");
+}
+```
+
+## Result
+
+We test the sensor by giving 12 measurement points from -2A to 2A input range. The voltage reading of each corresponding measurement is seen as:
+
+|Input Current, A|Output Voltage, V|
+|---|---|
+|-2|2.148|
+|-1.5|2.224|
+|-1|2.312|
+|-0.5|2.403|
+|-0.2|2.44|
+|0|2.474|
+|0.2|2.505|
+|0.5|2.546|
+|1|2.645|
+|1.5|2.727|
+|2|2.817|
 
 
 

@@ -16,7 +16,6 @@ This module will convert a higher 0-25V DC voltage to an equivalent 0-5V voltage
 ## Example Code
 
 
-
 ```cpp
 
 void setup(){
@@ -26,7 +25,7 @@ Serial.begin(9600);     // Start communication with 9600 baud
 void loop()
 {
   int sensor=analogRead(A1); // Incoming analog signal read
-  
+
   //Write to serial port
   Serial.print("Voltage: ");
   Serial.print(sensor*5);

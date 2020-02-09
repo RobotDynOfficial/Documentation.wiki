@@ -6,15 +6,15 @@ Transistor DC Relay lets your microcontroller control a higher-power 24V/30A cir
 
 ## MOSFET IRF540NPbF Transistor Specifications
 
-ID @ TC = 25°C Continuous Drain Current, VGS @ 10V:     **33 A**
-ID @ TC = 100°C Continuous Drain Current, VGS @ 10V:    **23 A**
-IDM Pulsed Drain Current:                               **110 A**
-PD @TC = 25°C Power Dissipation:                        **130 W**
-Linear Derating Factor:                                 **0.87 W/°C**
-VGS Gate-to-Source Voltage: ±                           **20 V**
-IAR Avalanche Current:                                  **16 A**
-EAR Repetitive Avalanche Energy:                        **13 mJ**
-dv/dt Peak Diode Recovery dv/dt:                        **7.0 V/ns**
+* ID @ TC = 25°C Continuous Drain Current, VGS @ 10V:     **33 A**
+* ID @ TC = 100°C Continuous Drain Current, VGS @ 10V:    **23 A**
+* IDM Pulsed Drain Current:                               **110 A**
+* PD @TC = 25°C Power Dissipation:                        **130 W**
+* Linear Derating Factor:                                 **0.87 W/°C**
+* VGS Gate-to-Source Voltage: ±                           **20 V**
+* IAR Avalanche Current:                                  **16 A**
+* EAR Repetitive Avalanche Energy:                        **13 mJ**
+* dv/dt Peak Diode Recovery dv/dt:                        **7.0 V/ns**
 
 
 ## Connection

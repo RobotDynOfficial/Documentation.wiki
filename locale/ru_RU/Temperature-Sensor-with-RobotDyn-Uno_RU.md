@@ -282,17 +282,17 @@ void matrixPrint(String tape){
 
 ## DH11 + LCD1602 + SD + RTC
 
-![](mages/Temperature-Sensor-with-RobotDyn-Uno_2.gif)
+![](images/Temperature-Sensor-with-RobotDyn-Uno_2.gif)
 
 
 ## DH11 + LED matrix + SD + RTC
 
-![](mages/Temperature-Sensor-with-RobotDyn-Uno_3.gif)
+![](images/Temperature-Sensor-with-RobotDyn-Uno_3.gif)
 
 
 ## DH11 + сегментный индикатор + SD + RTC
 
-![](mages/Temperature-Sensor-with-RobotDyn-Uno_4.gif)
+![](images/Temperature-Sensor-with-RobotDyn-Uno_4.gif)
 
 ## На SD карту в файл file.txt пишутся данные с датчика в таком виде:
 

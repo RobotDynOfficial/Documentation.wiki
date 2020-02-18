@@ -1,4 +1,4 @@
-# LM2596 DC/DC Step-down Adjustable Power Supply Module with LED display, In: **3..36, Out:1.5..34V 3A
+# LM2596 DC/DC Step-down Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A
 
 ![](images/LM2596 DC|DC Step-down Adjustable Power Supply Module with LED display, In: **3..36, Out:1.5..34V 3A_1.jpg)
 

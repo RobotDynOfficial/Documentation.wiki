@@ -25,6 +25,9 @@ In order to guarantee the stability of the output please keep the minimum differ
 
 **PowerIn** terminals are **GREEN**, **PowerOut** terminals are **BLUE**
 
+Use the **"Adjust V-out"** potentiometer to adjust the out put voltage according to the instructions below.
+
+
 ## How to Use
 
 * Connect your RobotDyn LM2596 to the power source and to the load circuit

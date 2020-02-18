@@ -1,6 +1,6 @@
 # LM2596 DC/DC Step-down Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A
 
-![](images/LM2596 DC|DC Step-down-Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A_1.jpg)
+![](images/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module-with-LED-display,-In:-3..36,-Out:1.5..34V-3A_1.jpg)
 
 The RobotDyn LM2596 Power Supply is a step-down (buck) switching regulator, capable of driving a 3-A load with excellent line and load
 
@@ -21,7 +21,7 @@ In order to guarantee the stability of the output please keep the minimum differ
 * Voltage regulation: **±0.5% (in order to reach the point at which the no-load output voltage will be higher, but as long as there is with 1 mA load, the output voltage is normal, and will not affect the function, please be assured about that when use it.)**
 * Short circuit protection: **current limiting, overheating protection**
 
-![](images/LM2596 DC|DC Step-down Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A_2.jpg)
+![](images/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module-with-LED-display,-In:-3..36,-Out:1.5..34V-3A_2.jpg)
 
 **PowerIn** terminals are **GREEN**, **PowerOut** terminals are **BLUE**
 

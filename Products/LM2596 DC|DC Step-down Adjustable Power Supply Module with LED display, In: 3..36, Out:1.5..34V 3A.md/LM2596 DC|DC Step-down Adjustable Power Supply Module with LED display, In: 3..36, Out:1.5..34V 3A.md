@@ -25,7 +25,7 @@ In order to guarantee the stability of the output please keep the minimum differ
 
 **PowerIn** terminals are **GREEN**, **PowerOut** terminals are **BLUE**
 
-Use the **"Adjust V-out"** potentiometer to adjust the out put voltage according to the instructions below.
+Use the **"Adjust V-out"** potentiometer (blue plastic element with a metal knob) to adjust the out put voltage according to the instructions below.
 
 
 ## How to Use

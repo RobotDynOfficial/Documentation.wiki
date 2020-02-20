@@ -55,11 +55,11 @@ order to ensure the normal starting of oscillation, the macro definition of HSE_
 #### Flash
 
 * Flash Erasing Speed:
-
+
     The 1KB pages **erasing speed** of APM32 Flash is about **90% faster** than that of Sxx32.
 
 * Flash Programming speed:
-
+
     The 16bit **programming speed** of APM32 Flash is about **65% faster** than that of Sxx32.
 
 * Flash Access Speed:
@@ -144,7 +144,7 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
     The **power consumption of APM32 backup battery** is **similar** to that of Sxx32
 
 * ESD
-
+
     In the ESD MM (machine mode) mode of APM32, the voltage of PC13, PC14, and PC15 can only reach about 130V. During PCBA processing, if the equipment AC leaks over 130V, EOS may occur damage in APM32.
 
 * Radio Frequency Interference

@@ -32,7 +32,7 @@ Use the **"Adjust V-out"** potentiometer (blue plastic element with a metal knob
 
 * Connect your RobotDyn LM2596 to the power source and to the load circuit
 * Switch to Outout Display by pressing the button till "OUT" LED is ON
-* Adjust the Putput voltage by turning the potentiometer
+* Adjust the Output voltage by turning the potentiometer
 * Switch to Input Display by pressing the button till "IN" LED is ON to observe the Input voltage on the LED display
 
 

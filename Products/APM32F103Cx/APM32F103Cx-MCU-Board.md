@@ -76,8 +76,9 @@ order to ensure the normal starting of oscillation, the macro definition of HSE_
 #### The Code Running Speed
 
 The APM and Sxx32 have different speed in code running. The comparison for them is as following (dominant frequency 48MHz):
-|---|---|---|---|---|---|
+
 |Delay Type|i++|For Loop|While Loop|Calling function for loop|Calling function while loop|
+|---|---|---|---|---|---|
 |APM32F103VB|79.68us|63.08us|63.12us|63.28us|63.28us|
 |Sxx32F103VB|79.68us|52.8us|63.16us|63.36us|52.96us|
 

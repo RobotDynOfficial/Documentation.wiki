@@ -34,3 +34,8 @@ Use the **"Adjust V-out"** potentiometer (blue plastic element with a metal knob
 * Switch to Output Display by pressing the button till "OUT" LED is ON
 * Adjust the Output voltage by turning the potentiometer
 * Switch to Input Display by pressing the button till "IN" LED is ON to observe the Input voltage on the LED display
+
+
+## Schematics
+
+![](images/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module-with-LED-display,-In:-3..36,-Out:1.5..34V-3A_3.png)

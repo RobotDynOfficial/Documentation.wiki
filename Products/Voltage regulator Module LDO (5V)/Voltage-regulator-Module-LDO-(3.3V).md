@@ -1,6 +1,6 @@
-# Voltage regulator Module LDO (5V)
+# Voltage regulator Module LDO (3.3V)
 
-![](images/Voltage-regulator-Module-LDO-(5V)_1.jpg)
+![](images/Voltage-regulator-Module-LDO-(3.3V)_1.jpg)
 
 The RobotDyn Voltage regulator Module LDO is a linear voltage regulator, capable of driving a 800 mA load at 5 V.
 
@@ -19,11 +19,11 @@ In general, linear voltage regulators are less expensive than switchable regulat
 * Size: **35 * 18 mm**
 
 
-![](images/Voltage-regulator-Module-LDO-(5V)_2.jpg)
+![](images/Voltage-regulator-Module-LDO-(3.3V)_2.jpg)
 
 **PowerIn** terminals are **GREEN**, **PowerOut** terminals are **BLUE**
 
 
 ## Schematics
 
-![](images/Voltage-regulator-Module-LDO-(5V)_3.png)
+![](images/Voltage-regulator-Module-LDO-(3.3V)_3.png)

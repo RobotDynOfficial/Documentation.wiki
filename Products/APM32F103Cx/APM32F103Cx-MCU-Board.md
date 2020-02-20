@@ -23,15 +23,21 @@ Library Function and Sample Application: They apply the same library function an
 #### Clock
 
 * HSE dominant frequency:
+
  APM32 nominal frequency is up to 96MHz
+
  Sxx32 nominal frequency 72MHz
+
 * HSI dominant frequency:
+
  APM32 dominant frequency is up to 64MHz, clock accuracy is ±1%
+
  Sxx32 dominant frequency is up to 64MHz, clock accuracy is ±(1.1~1.8)%
 
 **Note:** Please pay attention to the accuracy of HSI clock when using an High Speed Internal Clock at high or low temperature.
 
-* HSE run-up time::
+* HSE run-up time:
+
  AAPM32 HSE Run-up time recommend to set 0x3200,maximum value is 0xFFFF。
  Sxx32 Run-up time recommend to set 0x0500
 
@@ -49,29 +55,34 @@ order to ensure the normal starting of oscillation, the macro definition of HSE_
 
 * Flash Erasing Speed:
 
-    The 1KB pages erasing speed of APM32 Flash is about 90% faster than that of Sxx32.
+    The 1KB pages **erasing speed** of APM32 Flash is about **90% faster** than that of Sxx32.
 
 * Flash Programming speed:
 
-    The 16bit programming speed of APM32 Flash is about 65% faster than that of Sxx32.
+    The 16bit **programming speed** of APM32 Flash is about **65% faster** than that of Sxx32.
 
 * Flash Access Speed:
 
     The wait cycle to insert Flash in FLASH_ACT register is strictly set in accordance with the product specification.
 
-* Relation between APM32 system frequency and the wait time to access Flash (practical test, standard setting suggested by Sxx32)
+* Relation between APM32 system frequency and the wait time to access Flash (practical test, standard setting suggested by Sxx32):
 
     0 wait cycle, when 0<SYSCLK<24MHz
+
     1 wait cycle, when 24<SYSCLK<48MHz
+
     2 wait cycle, when 48<SYSCLK<72MHz
+
     3 wait cycle, when 72<SYSCLK<96MHz
 
-* Relation between Sxx32 system frequency and the wait time to access Flash (the reliability is not guaranteed when Sxx32 using is out of specification)
+* Relation between Sxx32 system frequency and the wait time to access Flash (the reliability is not guaranteed when Sxx32 using is out of specification):
 
     0 wait cycle, when 0<SYSCLK<56MHz
+
     1 wait cycle, when 56<SYSCLK<72MHz
 
 **Note:** APM adopted the advanced eFlash technology, having faster speed in Flash erasing and programming. The Flash reading speed is different from that of Sxx32, and should be strictly set in accordance with the above parameters.
+
 
 #### The Code Running Speed
 
@@ -84,6 +95,7 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
 
 **Note:** Please note that there will be error occurred in the accurate time for while & for loop delays.
 
+
 ### Peripheral
 
 * QSPI Interface:
@@ -94,9 +106,9 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
 
 * Use both USB and CAN
 
-    USB and CAN of APM32 can be used simultaneously;
+    USB and CAN of APM32 **can** be used simultaneously;
 
-    USB and CAN of Sxx32 cannot be used simultaneously
+    USB and CAN of Sxx32 **cannot** be used simultaneously
 
 * WFE Event Interrupt
 
@@ -114,21 +126,21 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
 
     The GPIO of APM32 needs to enable internal pull-up resistance by software or add external pull-up resistance when the output is at high power level, otherwise, the output voltage may be affected by the external environment and cannot output stable level.
 
-    The GPIO of sxx32 is stable by default and does not need special configuration.
+    The GPIO of Sxx32 is stable by default and does not need special configuration.
 
 ### Electrical Characteristics
 
 * Power Consumption:
     
-    The operating power consumption of APM32 is about 30% lower than that of Sxx32
+    The **operating power** consumption of APM32 is about **30% lower** than that of Sxx32
 
-    The sleep power consumption of APM32 is about 10% lower than that of Sxx32
+    The **sleep power** consumption of APM32 is about **10% lower** than that of Sxx32
 
-    The shutdown power consumption of APM32 is similar to that of Sxx32
+    The **shutdown power** consumption of APM32 is **similar** to that of Sxx32
 
-    The standby power consumption of APM32 is 23%~50% higher than that of Sxx32. This parameter will be optimized in the next version
+    The **standby power** consumption of APM32 is **23%~50% higher** than that of Sxx32. This parameter will be optimized in the next version
 
-    The power consumption of APM32 backup battery is similar to that of Sxx32
+    The **power consumption of APM32 backup battery** is **similar** to that of Sxx32
 
 * ESD
 

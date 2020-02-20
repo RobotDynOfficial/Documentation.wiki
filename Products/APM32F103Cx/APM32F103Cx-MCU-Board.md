@@ -49,7 +49,11 @@ order to ensure the normal starting of oscillation, the macro definition of HSE_
 #define HSE_STARTUP_TIMEOUT ((uint16_t)0x3200) (suggested 0x3200, maximum 0xffff)
 ```
 
+
+
 ![](images/APM32F103Cx-MCU-Board_3.jpg)
+
+
 
 
 #### Flash

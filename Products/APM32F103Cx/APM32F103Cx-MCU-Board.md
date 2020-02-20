@@ -24,9 +24,9 @@ Library Function and Sample Application: They apply the same library function an
 
 * HSE dominant frequency:
 
-    APM32 nominal frequency is up to 96MHz
+    APM32 nominal frequency is up to **96MHz**
 
-    Sxx32 nominal frequency 72MHz
+    Sxx32 nominal frequency **72MHz**
 
 * HSI dominant frequency:
 
@@ -38,9 +38,9 @@ Library Function and Sample Application: They apply the same library function an
 
 * HSE run-up time:
 
-    AAPM32 HSE Run-up time recommend to set 0x3200,maximum value is 0xFFFF。
+    AAPM32 HSE Run-up time recommend to set **0x3200**,maximum value is **0xFFFF**
 
-    Sxx32 Run-up time recommend to set 0x0500
+    Sxx32 Run-up time recommend to set **0x0500**
 
 **Note:** HSE run-up time: Under the standard crystal oscillator circuit, the measured values of SU(HSE) of APM32 and Sxx32 are both less than 2ms, but the oscillation starting can be easily affected by external circuit and crystal oscillator parameters. The oscillator cannot be started when the Timeout is set as 0x0500, which may concerns the external circuit and oscillator model. In
 order to ensure the normal starting of oscillation, the macro definition of HSE_STARTUP_TIMEOUT can be modified.The V3.x version library function, macro definition is in the XXX32F10x.h; the libraries before V3.0, macro definition is in the XXX32f10x_RCC.c.The crystal oscillator circuit is suggested to be: (the capacitance value should match the indicated crystal oscillator model):

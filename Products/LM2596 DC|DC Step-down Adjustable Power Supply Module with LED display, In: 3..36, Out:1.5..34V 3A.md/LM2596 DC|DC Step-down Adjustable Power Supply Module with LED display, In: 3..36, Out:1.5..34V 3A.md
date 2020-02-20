@@ -2,7 +2,7 @@
 
 ![](images/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module-with-LED-display,-In:-3..36,-Out:1.5..34V-3A_1.jpg)
 
-The RobotDyn LM2596 Power Supply is a step-down (buck) switching regulator, capable of driving a 3-A load with excellent line and load
+The RobotDyn LM2596 Power Supply Moduke with LED Display is a step-down (buck) switching regulator, capable of driving a 3-A load with excellent line and load
 
 In order to guarantee the stability of the output please keep the minimum differential pressure of 1.5 V.
 
@@ -31,16 +31,6 @@ Use the **"Adjust V-out"** potentiometer (blue plastic element with a metal knob
 ## How to Use
 
 * Connect your RobotDyn LM2596 to the power source and to the load circuit
-* Switch to Outout Display by pressing the button till "OUT" LED is ON
+* Switch to Output Display by pressing the button till "OUT" LED is ON
 * Adjust the Output voltage by turning the potentiometer
 * Switch to Input Display by pressing the button till "IN" LED is ON to observe the Input voltage on the LED display
-
-
-# Safety Standard Compliance
-
-
-|Parameter|Specification |
-|---|---|
-| | CAN/CSA-C22.2 No. 60950-1-03|
-|Fire and Electric Shock|UL 60950-1:2003|
-| |EN 60950-1:2001|

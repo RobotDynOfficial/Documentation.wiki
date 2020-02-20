@@ -34,3 +34,7 @@ Use the **"Adjust V-out"** potentiometer (blue plastic element with a metal knob
 * Connect a voltmeter to the Output terminals
 * Adjust the Output voltage by turning the potentiometer
 
+
+## Schematics
+
+![](images/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module,-In:-3..36,-Out:1.5..34V-3A_3.png)

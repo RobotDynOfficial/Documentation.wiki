@@ -4,7 +4,7 @@ APM32F103Cx MCU Board is an advanced version of our popular STM32F103CxT6 boards
 is attached to AHB bus. It can efficiently handle complex floating point operation, such as decoding algorithm for scanning gun, closed-loop control for motor, PID algorithm, fast Fourier transform, etc., which accelerates the processing capacity of the system.
 
 ## Similarity
-
+
 * Pin Definition: The pins with same packages have the same definitions, and the new added function is completed by Pin Reuse.
 * Memory Mapping: Memory and register have the same addresses, with new functions occupying the reserved address area.
 * Compiling Environment: They have the same compiling simulation tools for compiling by keil and downloading by JTAG.
@@ -16,8 +16,8 @@ Library Function and Sample Application: They apply the same library function an
 ### System
 
 #### M3 Core:
-
-* APM32 applies the latest version of the M3 core with a separate FPU unit added, which enables for single-precision floating-point operation.
+
+* APM32 applies the latest version of the M3 core with a separate FPU unit added, which enables for single-precision floating-point operation.
 * The Sxx32 M3 core is an older version with higher power consumption and no FPU unit.
 
 #### Clock
@@ -94,22 +94,23 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
 * Use both USB and CAN
 
     USB and CAN of APM32 can be used simultaneously;
+
     USB and CAN of Sxx32 cannot be used simultaneously
 
 * WFE Event Interrupt
-
+
     As APM32F103 will fail to execute the first WFE instruction, only the second WFE instruction can work properly. It is because of the different version of M3 core.
 
     Sxx32 executes WFE instruction only once.
 
 * SPI
-
+    
     When APM32 SPI interface operates, changing parameter configuration without turning off SPI Enable will lead to SPI clock disorder. The normal steps in SPI parameter configuration are to firstly close SPI enable, modify SPI configuration, then turn on SPI enable.
 
     SPI clock will be normal when Sxx32 SPI interface is operated as above steps.
 
 * GPIO
-
+
     The GPIO of APM32 needs to enable internal pull-up resistance by software or add external pull-up resistance when the output is at high power level, otherwise, the output voltage may be affected by the external environment and cannot output stable level.
 
     The GPIO of sxx32 is stable by default and does not need special configuration.

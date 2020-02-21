@@ -1,5 +1,5 @@
 === Welcome to RobotDyn Documentation Wiki!
-
+[.two-col]
 ==== RobotDyn Products Documentation
 
 .Modules

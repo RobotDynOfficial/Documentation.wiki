@@ -31,9 +31,9 @@ https://github.com/RobotDynOfficial/Documentation/wiki/Sens-Current-ACS712-5A[Se
 https://github.com/RobotDynOfficial/Documentation/wiki/Simple-DC-Voltage-Sensor,-VDC-25V[Simple DC Voltage Sensor, VDC 25V] +
 https://github.com/RobotDynOfficial/Documentation/wiki/Transistor-DC-Relay,-5V-logic,-DC-24V-30A[Transistor DC Relay, 5V logic, DC 24V 30A] +
 https://github.com/RobotDynOfficial/Documentation/wiki/Voltage-regulator-Module-LDO-(5V)[Voltage regulator Module LDO (5V)] +
-https://github.com/RobotDynOfficial/Documentation/wiki/LM2596 DC|DC Step-down Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A[LM2596 DC|DC Step down Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A] +
+https://github.com/RobotDynOfficial/Documentation/wiki/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module-with-LED-display,-In:-3..36,-Out:1.5..34V-3A[LM2596 DC|DC Step down Adjustable Power Supply Module with LED display, In: 3..36, Out:1.5..34V 3A] +
 https://github.com/RobotDynOfficial/Documentation/wiki/Voltage-regulator-Module-LDO-(3.3V)[Voltage regulator Module LDO (3.3V)] +
-https://github.com/RobotDynOfficial/Documentation/wiki/LM2596 DC|DC Step-down Adjustable Power Supply Module, In: 3..36, Out:1.5..34V 3A[LM2596 DC|DC Step down Adjustable Power Supply Module, In: 3..36, Out:1.5..34V 3A] +
+https://github.com/RobotDynOfficial/Documentation/wiki/LM2596-DC|DC-Step-down-Adjustable-Power-Supply-Module,-In:-3..36,-Out:1.5..34V-3A[LM2596 DC|DC Step down Adjustable Power Supply Module, In: 3..36, Out:1.5..34V 3A] +
 https://github.com/RobotDynOfficial/Documentation/wiki/DC|DC-Converter-StepUp-0.9..5V-to-5V-USB[DC|DC Converter StepUp 0.9..5V to 5V USB] +
 https://github.com/RobotDynOfficial/Documentation/wiki/MicroUSB-Li-Ion-Battery-Charger-(TP4056)[MicroUSB Li Ion Battery Charger (TP4056)] +
 https://github.com/RobotDynOfficial/Documentation/wiki/MicroUSB-Li-Ion-Battery-Charger-(TP4056)-with-Protection[MicroUSB Li Ion Battery Charger (TP4056) with Protection] +

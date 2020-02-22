@@ -1,7 +1,7 @@
 === Welcome to RobotDyn Documentation Wiki!
 [.two-col]
 ==== RobotDyn Products Documentation
-
+include::https://dl.ru[]
 .Modules
 [%collapsible]
 ====

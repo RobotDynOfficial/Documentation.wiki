@@ -155,3 +155,7 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
 
     Please take the design of GND, power routing, and decoupling capacitor into consideration when planning the APM32 and RF chip Layout.
 
+## Software
+
+There are a lot of useful resources available on the Apex Micro (apexmic.com) [product page](https://www.apexmic.com/en/newproduct/apm2/16): tool chain, SDK, libraries, etc.
+

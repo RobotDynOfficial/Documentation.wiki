@@ -157,5 +157,5 @@ The APM and Sxx32 have different speed in code running. The comparison for them 
 
 ## Software
 
-There are a lot of useful resources available on the Apex Micro (apexmic.com) [product page](https://www.apexmic.com/en/newproduct/apm2/16): tool chain, SDK, libraries, etc.
+There are a lot of useful resources available on the Apex Micro (apexmic.com) [product page](https://www.apexmic.com/en/newproduct/apm2/16): tool chain, SDK, libraries, etc. in the Download Resources section.
 
